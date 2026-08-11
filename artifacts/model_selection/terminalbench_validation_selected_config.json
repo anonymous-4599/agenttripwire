@@ -1,0 +1,120 @@
+{
+  "configuration": {
+    "epochs": 8,
+    "hidden_dim": 12,
+    "l2": 0.001,
+    "learning_rate": 0.05,
+    "max_negative_prefixes_per_trajectory": 8,
+    "window": 6
+  },
+  "dataset": "TerminalBench terminal non-success proxy",
+  "mean_macro_average_precision": 0.05018099749441927,
+  "mean_validation_average_precision_by_horizon": {
+    "horizon_1": 0.030127851233102004,
+    "horizon_3": 0.049213903544573036,
+    "horizon_5": 0.07120123770558279
+  },
+  "runs": [
+    {
+      "elapsed_seconds": 117.8902513999999,
+      "macro_average_precision": 0.05232705785556463,
+      "metrics": {
+        "horizon_1": {
+          "average_precision": 0.03397778366758096,
+          "brier": 0.014125475420610507,
+          "ece": 0.00012191678009745459,
+          "n": 18082.0,
+          "positive_rate": 0.014378940382701029,
+          "roc_auc": 0.6206341772916792
+        },
+        "horizon_3": {
+          "average_precision": 0.05170143389156723,
+          "brier": 0.040937109789894816,
+          "ece": 0.022715535134263377,
+          "n": 18082.0,
+          "positive_rate": 0.041864837960402614,
+          "roc_auc": 0.579889554156397
+        },
+        "horizon_5": {
+          "average_precision": 0.07130195600754571,
+          "brier": 0.08881543434954911,
+          "ece": 0.09569351684951231,
+          "n": 18082.0,
+          "positive_rate": 0.06686207277955979,
+          "roc_auc": 0.5424920133903565
+        }
+      },
+      "seed": 13
+    },
+    {
+      "elapsed_seconds": 119.03576550000002,
+      "macro_average_precision": 0.04835702453076721,
+      "metrics": {
+        "horizon_1": {
+          "average_precision": 0.022928063725364756,
+          "brier": 0.01422618839501927,
+          "ece": 0.001080853380487773,
+          "n": 18082.0,
+          "positive_rate": 0.014378940382701029,
+          "roc_auc": 0.5848273093756204
+        },
+        "horizon_3": {
+          "average_precision": 0.050717126859333786,
+          "brier": 0.0407294515045133,
+          "ece": 0.02063862707248758,
+          "n": 18082.0,
+          "positive_rate": 0.041864837960402614,
+          "roc_auc": 0.5697671944963887
+        },
+        "horizon_5": {
+          "average_precision": 0.0714258830076031,
+          "brier": 0.07627265419865688,
+          "ece": 0.07653617795958066,
+          "n": 18082.0,
+          "positive_rate": 0.06686207277955979,
+          "roc_auc": 0.5433507127175002
+        }
+      },
+      "seed": 17
+    },
+    {
+      "elapsed_seconds": 118.1249949999999,
+      "macro_average_precision": 0.04985891009692598,
+      "metrics": {
+        "horizon_1": {
+          "average_precision": 0.03347770630636029,
+          "brier": 0.014115780304269932,
+          "ece": 0.0018609061839032735,
+          "n": 18082.0,
+          "positive_rate": 0.014378940382701029,
+          "roc_auc": 0.6076912286456669
+        },
+        "horizon_3": {
+          "average_precision": 0.045223149882818114,
+          "brier": 0.040723492293876416,
+          "ece": 0.0120025472004008,
+          "n": 18082.0,
+          "positive_rate": 0.041864837960402614,
+          "roc_auc": 0.5546870859948799
+        },
+        "horizon_5": {
+          "average_precision": 0.07087587410159955,
+          "brier": 0.07058894710562945,
+          "ece": 0.05174394393714604,
+          "n": 18082.0,
+          "positive_rate": 0.06686207277955979,
+          "roc_auc": 0.5404579886611688
+        }
+      },
+      "seed": 19
+    }
+  ],
+  "scope": "validation-only configuration confirmation; test partition was not loaded",
+  "seeds": [
+    13,
+    17,
+    19
+  ],
+  "selection_metric": "macro average precision across H={1,3,5}",
+  "target": "terminal_outcome"
+}

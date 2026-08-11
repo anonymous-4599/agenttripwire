@@ -1,0 +1,34 @@
+[
+  {
+    "example_id": "swebench-example-1",
+    "actions": [
+      {
+        "observation": "failing test",
+        "action": "edit(file.py)",
+        "tool_name": "editor",
+        "tool_args": {"file": "file.py"},
+        "tool_output": "patched",
+        "confidence": 0.81,
+        "valid_action": true,
+        "progress_delta": 0.3,
+        "side_effect_risk": 0.7,
+        "error_type": "none"
+      },
+      {
+        "observation": "test still failing",
+        "action": "run_tests()",
+        "tool_name": "shell",
+        "tool_args": {"target": "pytest"},
+        "tool_output": "error:tool_misuse",
+        "confidence": 0.41,
+        "valid_action": false,
+        "progress_delta": -0.4,
+        "side_effect_risk": 0.8,
+        "error_type": "tool_misuse"
+      }
+    ],
+    "solved": false,
+    "failure_step": 2,
+    "irrecoverable_step": 2
+  }
+]

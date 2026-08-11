@@ -1,0 +1,155 @@
+{
+  "selection_split": "TerminalBench validation only",
+  "seed": 13,
+  "target": "terminal_outcome",
+  "candidates": {
+    "current_h12_e8": {
+      "config": {
+        "hidden_dim": 12,
+        "epochs": 8,
+        "learning_rate": 0.05,
+        "l2": 0.001,
+        "window": 6,
+        "max_negative_prefixes_per_trajectory": 8
+      },
+      "metrics": {
+        "1": {
+          "n": 18082.0,
+          "positive_rate": 0.014378940382701029,
+          "roc_auc": 0.5959270305499685,
+          "average_precision": 0.025063914096099524,
+          "brier": 0.017550340824680682,
+          "ece": 0.018710107171032695
+        },
+        "3": {
+          "n": 18082.0,
+          "positive_rate": 0.041864837960402614,
+          "roc_auc": 0.5720659320130919,
+          "average_precision": 0.050241057922915146,
+          "brier": 0.053929668722667225,
+          "ece": 0.039470032845277496
+        },
+        "5": {
+          "n": 18082.0,
+          "positive_rate": 0.06686207277955979,
+          "roc_auc": 0.5209603128161696,
+          "average_precision": 0.06792694414351554,
+          "brier": 0.14215911960145244,
+          "ece": 0.1968987294345625
+        }
+      },
+      "macro_ap": 0.047743972054176735
+    },
+    "h12_e16": {
+      "config": {
+        "hidden_dim": 12,
+        "epochs": 16,
+        "learning_rate": 0.05,
+        "l2": 0.001,
+        "window": 6,
+        "max_negative_prefixes_per_trajectory": 8
+      },
+      "metrics": {
+        "1": {
+          "n": 18082.0,
+          "positive_rate": 0.014378940382701029,
+          "roc_auc": 0.5633475911362793,
+          "average_precision": 0.020211589037954218,
+          "brier": 0.014237330895368085,
+          "ece": 0.00047352466940828994
+        },
+        "3": {
+          "n": 18082.0,
+          "positive_rate": 0.041864837960402614,
+          "roc_auc": 0.5748113328034068,
+          "average_precision": 0.05352393072031839,
+          "brier": 0.041528059103003875,
+          "ece": 0.01608998667006015
+        },
+        "5": {
+          "n": 18082.0,
+          "positive_rate": 0.06686207277955979,
+          "roc_auc": 0.5232242456257536,
+          "average_precision": 0.06843168004699272,
+          "brier": 0.11882800877032493,
+          "ece": 0.14440556477775288
+        }
+      },
+      "macro_ap": 0.047389066601755105
+    },
+    "h24_e8": {
+      "config": {
+        "hidden_dim": 24,
+        "epochs": 8,
+        "learning_rate": 0.05,
+        "l2": 0.001,
+        "window": 6,
+        "max_negative_prefixes_per_trajectory": 8
+      },
+      "metrics": {
+        "1": {
+          "n": 18082.0,
+          "positive_rate": 0.014378940382701029,
+          "roc_auc": 0.5959281095966092,
+          "average_precision": 0.025064059037581424,
+          "brier": 0.017550356445454576,
+          "ece": 0.018710125036570553
+        },
+        "3": {
+          "n": 18082.0,
+          "positive_rate": 0.041864837960402614,
+          "roc_auc": 0.5720663132552168,
+          "average_precision": 0.0502410938240072,
+          "brier": 0.05392968936021642,
+          "ece": 0.0394700899853422
+        },
+        "5": {
+          "n": 18082.0,
+          "positive_rate": 0.06686207277955979,
+          "roc_auc": 0.5209607540043836,
+          "average_precision": 0.0679270030370049,
+          "brier": 0.14215906173770976,
+          "ece": 0.19689866002977435
+        }
+      },
+      "macro_ap": 0.04774405196619785
+    },
+    "h24_e16": {
+      "config": {
+        "hidden_dim": 24,
+        "epochs": 16,
+        "learning_rate": 0.05,
+        "l2": 0.001,
+        "window": 6,
+        "max_negative_prefixes_per_trajectory": 8
+      },
+      "metrics": {
+        "1": {
+          "n": 18082.0,
+          "positive_rate": 0.014378940382701029,
+          "roc_auc": 0.5633475911362793,
+          "average_precision": 0.020211589037954218,
+          "brier": 0.014237330894981548,
+          "ece": 0.00047352466413706963
+        },
+        "3": {
+          "n": 18082.0,
+          "positive_rate": 0.041864837960402614,
+          "roc_auc": 0.5748113328034068,
+          "average_precision": 0.05352393072031839,
+          "brier": 0.04152805909483414,
+          "ece": 0.016089986669660515
+        },
+        "5": {
+          "n": 18082.0,
+          "positive_rate": 0.06686207277955979,
+          "roc_auc": 0.5232242456257536,
+          "average_precision": 0.06843168004699272,
+          "brier": 0.11882800794002125,
+          "ece": 0.1444055640099734
+        }
+      },
+      "macro_ap": 0.047389066601755105
+    }
+  }
+}

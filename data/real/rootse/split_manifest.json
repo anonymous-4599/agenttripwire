@@ -1,0 +1,95 @@
+{
+  "allocation": {
+    "balance_score": 0.14095898463426998,
+    "groups": {
+      "test": [
+        "rootse-repo-55d5e9ed093a672d",
+        "rootse-repo-5ba52d1c90bd7b19",
+        "rootse-repo-709ca952a0a0f550",
+        "rootse-repo-ab4d91a7d954a7f5",
+        "rootse-repo-dc31a25d824acb79"
+      ],
+      "train": [
+        "rootse-repo-0127503f1ba5d702",
+        "rootse-repo-02cfe95fcd9cc60b",
+        "rootse-repo-28708dd41f9fd08f",
+        "rootse-repo-3abb1d2288e394d6",
+        "rootse-repo-3df501ae168f2ac9",
+        "rootse-repo-3e07a95f40df70d8",
+        "rootse-repo-405855495017b6dc",
+        "rootse-repo-46daf8dc309f5eb8",
+        "rootse-repo-55a84c527961be26",
+        "rootse-repo-5fb43ee49a52d1cc",
+        "rootse-repo-6cfd1794ed8d7b14",
+        "rootse-repo-707234ccd53a41c5",
+        "rootse-repo-73cf18b903811a5f",
+        "rootse-repo-88c25102b75af591",
+        "rootse-repo-88e1e5d9738ae7ad",
+        "rootse-repo-9455a0c7efcad80f",
+        "rootse-repo-9d6ba98b19ddbd45",
+        "rootse-repo-a3914e678ae90768",
+        "rootse-repo-af6881aba3f469ea",
+        "rootse-repo-c1f2815a6440c7f3",
+        "rootse-repo-cd1778d7f74b5e8e",
+        "rootse-repo-d71ad28532830186",
+        "rootse-repo-d9f212632a7d2710",
+        "rootse-repo-ed25d730fb49f45f",
+        "rootse-repo-f7fd1a5f61b0dfe8"
+      ],
+      "valid": [
+        "rootse-repo-17415b345d7425bb",
+        "rootse-repo-3a7981e1084b870d",
+        "rootse-repo-3c5e67a6bc79e5eb",
+        "rootse-repo-98f7457df34707f4",
+        "rootse-repo-e37129a02aeb121f"
+      ]
+    },
+    "selected_attempt": 97,
+    "totals": {
+      "failure_controls": 0.0,
+      "failure_events": 102.0,
+      "groups": 35.0,
+      "steps": 5268.0,
+      "trajectories": 102.0
+    }
+  },
+  "allow_published_benchmark_labels": true,
+  "attempts": 256,
+  "fractions": {
+    "test": 0.15,
+    "train": 0.7,
+    "valid": 0.15
+  },
+  "input": "data\\real\\rootse_human_critical_error.jsonl",
+  "input_sha256": "c60665f77ff5ad69813f02f76f1d9f9503b58e982af2a09e0e960f376cdcfbd0",
+  "minimum_controls": 0,
+  "minimum_events": 10,
+  "minimum_groups": 5,
+  "seed": 2026,
+  "splits": {
+    "test": {
+      "failure_controls": 0.0,
+      "failure_events": 18.0,
+      "groups": 5,
+      "steps": 1044.0,
+      "trajectories": 18.0
+    },
+    "train": {
+      "failure_controls": 0.0,
+      "failure_events": 66.0,
+      "groups": 25,
+      "steps": 3241.0,
+      "trajectories": 66.0
+    },
+    "valid": {
+      "failure_controls": 0.0,
+      "failure_events": 18.0,
+      "groups": 5,
+      "steps": 983.0,
+      "trajectories": 18.0
+    }
+  },
+  "targets": [
+    "failure"
+  ]
+}

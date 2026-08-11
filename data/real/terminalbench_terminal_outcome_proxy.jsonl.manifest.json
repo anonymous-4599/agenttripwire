@@ -1,0 +1,61 @@
+{
+  "contains_only_agent_messages": true,
+  "emitted_task_groups": 89,
+  "export_sha256": "b60d905ed63d1bbb9f28dadcf6adf1f2bf3e348ddf3c4a9edc872fe4e11d2a32",
+  "output": "data\\real\\terminalbench_terminal_outcome_proxy.jsonl",
+  "provenance_enrichment": {
+    "affects_model_features": false,
+    "fields": [
+      "source_sha256",
+      "label_scope",
+      "label_protocol",
+      "published_label_source"
+    ],
+    "raw_source_shard_hashes_retained": true,
+    "reason": "Backfilled metadata fields added by the current importer after the original deterministic export.",
+    "records": 3313
+  },
+  "rows": {
+    "emitted": 3313,
+    "non_success": 1780,
+    "skipped_empty_logs": 17642,
+    "skipped_no_agent_messages": 65,
+    "source_rows": 52104,
+    "success": 1533
+  },
+  "schema_version": "agenttripwire-terminal-outcome-proxy-v1",
+  "selection": {
+    "eligible_task_groups": 89,
+    "eligible_trajectories": 34397,
+    "limit": null,
+    "max_per_task": 40,
+    "max_per_task_outcome": 20,
+    "policy": "stable_sha256_of_pinned_revision_and_source_row",
+    "selected_before_limit": 3313,
+    "selected_task_groups_before_limit": 89
+  },
+  "source_dataset": "yoonholee/terminalbench-trajectories",
+  "source_license": "Apache-2.0",
+  "source_revision": "04e8940f5b6736a7ce8d22224fe2f2af74163ed2",
+  "source_shards": [
+    {
+      "bytes": 114356912,
+      "name": "train-00000-of-00002.parquet",
+      "sha256": "e95bc8dc9f3e1b2f3c6c383d0a060064205d87e93e9ac9541847d1c511effdfa"
+    },
+    {
+      "bytes": 106636988,
+      "name": "train-00001-of-00002.parquet",
+      "sha256": "00d61614054bedcbadda9974cef30fe1e07d1701e7126edfa210f99840ae99b2"
+    }
+  ],
+  "source_url": "https://huggingface.co/datasets/yoonholee/terminalbench-trajectories",
+  "terminal_outcome_protocol": {
+    "failure_onset": null,
+    "irrecoverability_onset": null,
+    "label_kind": "terminal_outcome_proxy",
+    "outcome_source": "TerminalBench reward",
+    "restriction": "not valid for early-warning onset metrics without additional annotations",
+    "reward_as_feature": false
+  }
+}

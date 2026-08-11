@@ -1,0 +1,28 @@
+# Local environments, caches, and build products
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Third-party sources and large reconstructible real-data JSONL files.
+# Their pinned provenance manifests remain tracked.
+data/external/
+data/real/*.jsonl
+data/real/**/*.jsonl
+
+# Manuscript sources and generated paper assets are intentionally private.
+paper/
+scripts/make_paper_assets.py
+docs/codebase_and_paper_guide.md
+
+# Keep only the reported and validation-selection result artifacts.
+artifacts/*
+!artifacts/model_selection/
+!artifacts/model_selection/**
+!artifacts/terminalbench_terminal_outcome_protocol23_final/
+!artifacts/terminalbench_terminal_outcome_protocol23_final/**

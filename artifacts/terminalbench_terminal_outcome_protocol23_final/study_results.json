@@ -1,0 +1,3328 @@
+{
+  "alert_metric_convention": "any_prior_warning_recall counts any alert at or before the event; timely_event_recall requires an alert whose reported H-step label is positive. Thresholds are selected on validation by any-prior-warning utility.",
+  "audit": {
+    "duplicate_ids": {
+      "test": 0,
+      "train": 0,
+      "valid": 0
+    },
+    "split_group_overlap": {
+      "train_test": 0,
+      "train_valid": 0,
+      "valid_test": 0
+    },
+    "split_overlap": {
+      "train_test": 0,
+      "train_valid": 0,
+      "valid_test": 0
+    },
+    "splits": {
+      "test": {
+        "benchmarks": [
+          "terminalbench"
+        ],
+        "failure_free_trajectories": 497,
+        "failure_trajectories": 0,
+        "irrecoverability_free_trajectories": 497,
+        "irrecoverable_trajectories": 0,
+        "solved_trajectories": 237,
+        "split_groups": 13,
+        "steps": 16475,
+        "synthetic_trajectories": 0,
+        "task_families": [
+          "terminal_environment"
+        ],
+        "terminal_outcome_control_trajectories": 237,
+        "terminal_outcome_event_trajectories": 260,
+        "trajectories": 497
+      },
+      "train": {
+        "benchmarks": [
+          "terminalbench"
+        ],
+        "failure_free_trajectories": 2321,
+        "failure_trajectories": 0,
+        "irrecoverability_free_trajectories": 2321,
+        "irrecoverable_trajectories": 0,
+        "solved_trajectories": 1061,
+        "split_groups": 63,
+        "steps": 85233,
+        "synthetic_trajectories": 0,
+        "task_families": [
+          "terminal_environment"
+        ],
+        "terminal_outcome_control_trajectories": 1061,
+        "terminal_outcome_event_trajectories": 1260,
+        "trajectories": 2321
+      },
+      "valid": {
+        "benchmarks": [
+          "terminalbench"
+        ],
+        "failure_free_trajectories": 495,
+        "failure_trajectories": 0,
+        "irrecoverability_free_trajectories": 495,
+        "irrecoverable_trajectories": 0,
+        "solved_trajectories": 235,
+        "split_groups": 13,
+        "steps": 18082,
+        "synthetic_trajectories": 0,
+        "task_families": [
+          "terminal_environment"
+        ],
+        "terminal_outcome_control_trajectories": 235,
+        "terminal_outcome_event_trajectories": 260,
+        "trajectories": 495
+      }
+    },
+    "warnings": []
+  },
+  "forecast_convention": "At decision t, only steps [0,t) are visible; horizon H includes actions t through t+H-1.",
+  "heldout_bootstrap_convention": "heldout_group_bootstrap reports percentile intervals from deterministic cluster resampling of declared held-out split groups, using seed-averaged action scores. Paired differences use the same sampled groups for both methods.",
+  "heldout_group_bootstrap": {
+    "base_seed": 20260807,
+    "method": "deterministic grouped percentile bootstrap",
+    "replicates": 500,
+    "resampling_unit": "metadata.split_group; synthetic trajectories fall back to example_id",
+    "seed_aggregation": "Arithmetic mean of aligned held-out action scores across reported model seeds before resampling.",
+    "tasks": {
+      "terminal_outcome": {
+        "horizon_1": {
+          "difference_orientation": "tripwire minus comparator (negative Brier/ECE favours tripwire)",
+          "method_metrics": {
+            "empirical_prior": {
+              "average_precision": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.019570467263672793,
+                "ci95_percentile_low": 0.012340729471620876,
+                "estimate": 0.015781487101669194,
+                "split_groups": 13
+              },
+              "brier": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.019210383854533275,
+                "ci95_percentile_low": 0.01219440058521282,
+                "estimate": 0.01553342872987729,
+                "split_groups": 13
+              },
+              "ece": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.004787460681715101,
+                "ci95_percentile_low": 8.653754130465383e-05,
+                "estimate": 0.0009984805197115025,
+                "split_groups": 13
+              },
+              "positive_rate": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.019570467263672793,
+                "ci95_percentile_low": 0.012340729471620876,
+                "estimate": 0.015781487101669194,
+                "split_groups": 13
+              },
+              "roc_auc": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.5,
+                "ci95_percentile_low": 0.5,
+                "estimate": 0.5,
+                "split_groups": 13
+              }
+            },
+            "heuristic": {
+              "average_precision": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.017550483025370267,
+                "ci95_percentile_low": 0.009652897773601305,
+                "estimate": 0.012511568977020637,
+                "split_groups": 13
+              },
+              "brier": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.8218978930339297,
+                "ci95_percentile_low": 0.7298837413598256,
+                "estimate": 0.7805128436101095,
+                "split_groups": 13
+              },
+              "ece": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.8759473762771259,
+                "ci95_percentile_low": 0.8095743096239058,
+                "estimate": 0.8460560663603103,
+                "split_groups": 13
+              },
+              "positive_rate": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.019570467263672793,
+                "ci95_percentile_low": 0.012340729471620876,
+                "estimate": 0.015781487101669194,
+                "split_groups": 13
+              },
+              "roc_auc": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.4802223785207037,
+                "ci95_percentile_low": 0.3700503124942743,
+                "estimate": 0.41325671861287033,
+                "split_groups": 13
+              }
+            },
+            "linear_prefix": {
+              "average_precision": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.04973509020272122,
+                "ci95_percentile_low": 0.022163994252053735,
+                "estimate": 0.031160482373262563,
+                "split_groups": 13
+              },
+              "brier": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.022113435080080228,
+                "ci95_percentile_low": 0.015617930744463862,
+                "estimate": 0.01870086857019106,
+                "split_groups": 13
+              },
+              "ece": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.055418048853874996,
+                "ci95_percentile_low": 0.04248480053573237,
+                "estimate": 0.04911154170192708,
+                "split_groups": 13
+              },
+              "positive_rate": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.019570467263672793,
+                "ci95_percentile_low": 0.012340729471620876,
+                "estimate": 0.015781487101669194,
+                "split_groups": 13
+              },
+              "roc_auc": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.6691721521126914,
+                "ci95_percentile_low": 0.5818862972711273,
+                "estimate": 0.6246765815128442,
+                "split_groups": 13
+              }
+            },
+            "tripwire": {
+              "average_precision": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.04887904778927979,
+                "ci95_percentile_low": 0.02225566565800805,
+                "estimate": 0.03199929082782988,
+                "split_groups": 13
+              },
+              "brier": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.019036321552563913,
+                "ci95_percentile_low": 0.012293766664124583,
+                "estimate": 0.015522401347926236,
+                "split_groups": 13
+              },
+              "ece": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.009119405504848473,
+                "ci95_percentile_low": 0.0025607291602352195,
+                "estimate": 0.005925149000613436,
+                "split_groups": 13
+              },
+              "positive_rate": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.019570467263672793,
+                "ci95_percentile_low": 0.012340729471620876,
+                "estimate": 0.015781487101669194,
+                "split_groups": 13
+              },
+              "roc_auc": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.6519984608580287,
+                "ci95_percentile_low": 0.5534153056193812,
+                "estimate": 0.6087392964728765,
+                "split_groups": 13
+              }
+            }
+          },
+          "paired_differences_vs_reference": {
+            "empirical_prior": {
+              "average_precision": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.03164719278122184,
+                "ci95_percentile_low": 0.0088577181128907,
+                "estimate": 0.016217803726160687,
+                "split_groups": 13
+              },
+              "brier": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.00011832075751290634,
+                "ci95_percentile_low": -0.00017131477886637585,
+                "estimate": -1.1027381951054377e-05,
+                "split_groups": 13
+              },
+              "ece": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.008038647772659956,
+                "ci95_percentile_low": -0.0018750791279244787,
+                "estimate": 0.004926668480901933,
+                "split_groups": 13
+              },
+              "positive_rate": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.0,
+                "ci95_percentile_low": 0.0,
+                "estimate": 0.0,
+                "split_groups": 13
+              },
+              "roc_auc": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.15199846085802865,
+                "ci95_percentile_low": 0.0534153056193812,
+                "estimate": 0.1087392964728765,
+                "split_groups": 13
+              }
+            },
+            "heuristic": {
+              "average_precision": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.034666556801763566,
+                "ci95_percentile_low": 0.011405631800591676,
+                "estimate": 0.019487721850809242,
+                "split_groups": 13
+              },
+              "brier": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": -0.7104254373388554,
+                "ci95_percentile_low": -0.8095893316808137,
+                "estimate": -0.7649904422621833,
+                "split_groups": 13
+              },
+              "ece": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": -0.8067134299195361,
+                "ci95_percentile_low": -0.8672086206552176,
+                "estimate": -0.8401309173596968,
+                "split_groups": 13
+              },
+              "positive_rate": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.0,
+                "ci95_percentile_low": 0.0,
+                "estimate": 0.0,
+                "split_groups": 13
+              },
+              "roc_auc": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.25845668196641847,
+                "ci95_percentile_low": 0.10262625105984015,
+                "estimate": 0.19548257786000617,
+                "split_groups": 13
+              }
+            },
+            "linear_prefix": {
+              "average_precision": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.009028139130856164,
+                "ci95_percentile_low": -0.012841128452281369,
+                "estimate": 0.0008388084545673177,
+                "split_groups": 13
+              },
+              "brier": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": -0.0021719486892178147,
+                "ci95_percentile_low": -0.004294892332115172,
+                "estimate": -0.0031784672222648237,
+                "split_groups": 13
+              },
+              "ece": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": -0.038678085545106856,
+                "ci95_percentile_low": -0.048002320808701676,
+                "estimate": -0.04318639270131364,
+                "split_groups": 13
+              },
+              "positive_rate": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.0,
+                "ci95_percentile_low": 0.0,
+                "estimate": 0.0,
+                "split_groups": 13
+              },
+              "roc_auc": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.017866482056702142,
+                "ci95_percentile_low": -0.04893968373689677,
+                "estimate": -0.01593728503996772,
+                "split_groups": 13
+              }
+            }
+          },
+          "reference_method": "tripwire",
+          "resampling_unit": "declared split group",
+          "seed": 20260808
+        },
+        "horizon_3": {
+          "difference_orientation": "tripwire minus comparator (negative Brier/ECE favours tripwire)",
+          "method_metrics": {
+            "empirical_prior": {
+              "average_precision": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.05978241318101807,
+                "ci95_percentile_low": 0.0374862568317152,
+                "estimate": 0.046009104704097116,
+                "split_groups": 13
+              },
+              "brier": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.056505296530492674,
+                "ci95_percentile_low": 0.036106718796958856,
+                "estimate": 0.04390420514896418,
+                "split_groups": 13
+              },
+              "ece": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.017228472805811273,
+                "ci95_percentile_low": 0.00019989347867681062,
+                "estimate": 0.0034551643288903283,
+                "split_groups": 13
+              },
+              "positive_rate": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.05978241318101807,
+                "ci95_percentile_low": 0.0374862568317152,
+                "estimate": 0.046009104704097116,
+                "split_groups": 13
+              },
+              "roc_auc": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.5,
+                "ci95_percentile_low": 0.5,
+                "estimate": 0.5,
+                "split_groups": 13
+              }
+            },
+            "heuristic": {
+              "average_precision": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.053980185071611515,
+                "ci95_percentile_low": 0.02851681731568506,
+                "estimate": 0.036244745257845636,
+                "split_groups": 13
+              },
+              "brier": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.8045141549915277,
+                "ci95_percentile_low": 0.7024779695995986,
+                "estimate": 0.7627985997485593,
+                "split_groups": 13
+              },
+              "ece": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.8483670018379745,
+                "ci95_percentile_low": 0.7666734600667002,
+                "estimate": 0.8158284487578824,
+                "split_groups": 13
+              },
+              "positive_rate": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.05978241318101807,
+                "ci95_percentile_low": 0.0374862568317152,
+                "estimate": 0.046009104704097116,
+                "split_groups": 13
+              },
+              "roc_auc": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.47893601605310965,
+                "ci95_percentile_low": 0.36854496605786596,
+                "estimate": 0.4069907833861558,
+                "split_groups": 13
+              }
+            },
+            "linear_prefix": {
+              "average_precision": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.07138187233949629,
+                "ci95_percentile_low": 0.035704144531605565,
+                "estimate": 0.04552199210909699,
+                "split_groups": 13
+              },
+              "brier": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.12273467303380392,
+                "ci95_percentile_low": 0.07459896980739206,
+                "estimate": 0.09844422087888964,
+                "split_groups": 13
+              },
+              "ece": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.22493112018009576,
+                "ci95_percentile_low": 0.13400924066672998,
+                "estimate": 0.18446870407349256,
+                "split_groups": 13
+              },
+              "positive_rate": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.05978241318101807,
+                "ci95_percentile_low": 0.0374862568317152,
+                "estimate": 0.046009104704097116,
+                "split_groups": 13
+              },
+              "roc_auc": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.5693120550970613,
+                "ci95_percentile_low": 0.450422539685587,
+                "estimate": 0.5004864235371578,
+                "split_groups": 13
+              }
+            },
+            "tripwire": {
+              "average_precision": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.07839990477834011,
+                "ci95_percentile_low": 0.03760106252933659,
+                "estimate": 0.04894779995933787,
+                "split_groups": 13
+              },
+              "brier": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.05805172033718536,
+                "ci95_percentile_low": 0.04345586047475525,
+                "estimate": 0.04941620804668736,
+                "split_groups": 13
+              },
+              "ece": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.056069782673660994,
+                "ci95_percentile_low": 0.019006033057943655,
+                "estimate": 0.037590641290909506,
+                "split_groups": 13
+              },
+              "positive_rate": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.05978241318101807,
+                "ci95_percentile_low": 0.0374862568317152,
+                "estimate": 0.046009104704097116,
+                "split_groups": 13
+              },
+              "roc_auc": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.5706687437757209,
+                "ci95_percentile_low": 0.4671177436670745,
+                "estimate": 0.5110321193981342,
+                "split_groups": 13
+              }
+            }
+          },
+          "paired_differences_vs_reference": {
+            "empirical_prior": {
+              "average_precision": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.021668704319869524,
+                "ci95_percentile_low": -0.00307911665587097,
+                "estimate": 0.002938695255240757,
+                "split_groups": 13
+              },
+              "brier": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.009709021119836772,
+                "ci95_percentile_low": 0.000879724025484222,
+                "estimate": 0.0055120028977231755,
+                "split_groups": 13
+              },
+              "ece": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.05294422843694603,
+                "ci95_percentile_low": 0.0039991379426197095,
+                "estimate": 0.03413547696201918,
+                "split_groups": 13
+              },
+              "positive_rate": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.0,
+                "ci95_percentile_low": 0.0,
+                "estimate": 0.0,
+                "split_groups": 13
+              },
+              "roc_auc": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.07066874377572088,
+                "ci95_percentile_low": -0.03288225633292555,
+                "estimate": 0.0110321193981342,
+                "split_groups": 13
+              }
+            },
+            "heuristic": {
+              "average_precision": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.0265134909799001,
+                "ci95_percentile_low": 0.0069972306837768426,
+                "estimate": 0.012703054701492238,
+                "split_groups": 13
+              },
+              "brier": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": -0.6415824577303573,
+                "ci95_percentile_low": -0.7608524555617335,
+                "estimate": -0.713382391701872,
+                "split_groups": 13
+              },
+              "ece": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": -0.7407614144211436,
+                "ci95_percentile_low": -0.7971048890953654,
+                "estimate": -0.7782378074669729,
+                "split_groups": 13
+              },
+              "positive_rate": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.0,
+                "ci95_percentile_low": 0.0,
+                "estimate": 0.0,
+                "split_groups": 13
+              },
+              "roc_auc": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.14033846289365315,
+                "ci95_percentile_low": 0.05677486344281224,
+                "estimate": 0.1040413360119784,
+                "split_groups": 13
+              }
+            },
+            "linear_prefix": {
+              "average_precision": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.011665761784657823,
+                "ci95_percentile_low": -0.0019259993558026428,
+                "estimate": 0.0034258078502408806,
+                "split_groups": 13
+              },
+              "brier": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": -0.020914151531277347,
+                "ci95_percentile_low": -0.07571340996604803,
+                "estimate": -0.04902801283220228,
+                "split_groups": 13
+              },
+              "ece": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": -0.11324580393698913,
+                "ci95_percentile_low": -0.17127370170363948,
+                "estimate": -0.14687806278258306,
+                "split_groups": 13
+              },
+              "positive_rate": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.0,
+                "ci95_percentile_low": 0.0,
+                "estimate": 0.0,
+                "split_groups": 13
+              },
+              "roc_auc": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.03611118837343101,
+                "ci95_percentile_low": -0.027577065841951187,
+                "estimate": 0.010545695860976423,
+                "split_groups": 13
+              }
+            }
+          },
+          "reference_method": "tripwire",
+          "resampling_unit": "declared split group",
+          "seed": 20260810
+        },
+        "horizon_5": {
+          "difference_orientation": "tripwire minus comparator (negative Brier/ECE favours tripwire)",
+          "method_metrics": {
+            "empirical_prior": {
+              "average_precision": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.0930065953539454,
+                "ci95_percentile_low": 0.058413316666730414,
+                "estimate": 0.07295902883156298,
+                "split_groups": 13
+              },
+              "brier": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.08507208699644281,
+                "ci95_percentile_low": 0.055062672416949066,
+                "estimate": 0.06768097063190753,
+                "split_groups": 13
+              },
+              "ece": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.02675291426798105,
+                "ci95_percentile_low": 0.00028635171390118254,
+                "estimate": 0.006705347745598625,
+                "split_groups": 13
+              },
+              "positive_rate": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.0930065953539454,
+                "ci95_percentile_low": 0.058413316666730414,
+                "estimate": 0.07295902883156298,
+                "split_groups": 13
+              },
+              "roc_auc": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.5,
+                "ci95_percentile_low": 0.5,
+                "estimate": 0.5,
+                "split_groups": 13
+              }
+            },
+            "heuristic": {
+              "average_precision": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.08423435963551075,
+                "ci95_percentile_low": 0.04475745757197544,
+                "estimate": 0.05828428281084077,
+                "split_groups": 13
+              },
+              "brier": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.7966566666086033,
+                "ci95_percentile_low": 0.6801922237794711,
+                "estimate": 0.7460540367534853,
+                "split_groups": 13
+              },
+              "ece": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.8312345823174978,
+                "ci95_percentile_low": 0.7317807440279163,
+                "estimate": 0.7888785246304166,
+                "split_groups": 13
+              },
+              "positive_rate": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.0930065953539454,
+                "ci95_percentile_low": 0.058413316666730414,
+                "estimate": 0.07295902883156298,
+                "split_groups": 13
+              },
+              "roc_auc": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.4772890424881612,
+                "ci95_percentile_low": 0.3696622892869503,
+                "estimate": 0.4112856766690928,
+                "split_groups": 13
+              }
+            },
+            "linear_prefix": {
+              "average_precision": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.10758432155710879,
+                "ci95_percentile_low": 0.05773110189496154,
+                "estimate": 0.07271937806362942,
+                "split_groups": 13
+              },
+              "brier": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.19468782568899773,
+                "ci95_percentile_low": 0.12290669374779398,
+                "estimate": 0.1618590208147008,
+                "split_groups": 13
+              },
+              "ece": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.3043917435489596,
+                "ci95_percentile_low": 0.1788749357489942,
+                "estimate": 0.24709835439918074,
+                "split_groups": 13
+              },
+              "positive_rate": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.0930065953539454,
+                "ci95_percentile_low": 0.058413316666730414,
+                "estimate": 0.07295902883156298,
+                "split_groups": 13
+              },
+              "roc_auc": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.581481401882735,
+                "ci95_percentile_low": 0.46975107734704796,
+                "estimate": 0.5153706153115898,
+                "split_groups": 13
+              }
+            },
+            "tripwire": {
+              "average_precision": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.08880994464467953,
+                "ci95_percentile_low": 0.05000137797293549,
+                "estimate": 0.06223271610850863,
+                "split_groups": 13
+              },
+              "brier": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.16002494807608234,
+                "ci95_percentile_low": 0.11219307943042359,
+                "estimate": 0.13705108108481937,
+                "split_groups": 13
+              },
+              "ece": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.2573664483426459,
+                "ci95_percentile_low": 0.14579091241101227,
+                "estimate": 0.2068208153102045,
+                "split_groups": 13
+              },
+              "positive_rate": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.0930065953539454,
+                "ci95_percentile_low": 0.058413316666730414,
+                "estimate": 0.07295902883156298,
+                "split_groups": 13
+              },
+              "roc_auc": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.49481866809747843,
+                "ci95_percentile_low": 0.3887350004718524,
+                "estimate": 0.4326342104480485,
+                "split_groups": 13
+              }
+            }
+          },
+          "paired_differences_vs_reference": {
+            "empirical_prior": {
+              "average_precision": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": -0.0014152805224000903,
+                "ci95_percentile_low": -0.016125663079850493,
+                "estimate": -0.010726312723054347,
+                "split_groups": 13
+              },
+              "brier": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.10122309885030377,
+                "ci95_percentile_low": 0.030625003609618742,
+                "estimate": 0.06937011045291183,
+                "split_groups": 13
+              },
+              "ece": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.2485276207724067,
+                "ci95_percentile_low": 0.12086817387692675,
+                "estimate": 0.20011546756460585,
+                "split_groups": 13
+              },
+              "positive_rate": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.0,
+                "ci95_percentile_low": 0.0,
+                "estimate": 0.0,
+                "split_groups": 13
+              },
+              "roc_auc": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": -0.005181331902521607,
+                "ci95_percentile_low": -0.11126499952814763,
+                "estimate": -0.0673657895519515,
+                "split_groups": 13
+              }
+            },
+            "heuristic": {
+              "average_precision": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.007455250259037935,
+                "ci95_percentile_low": 0.00021526342464074088,
+                "estimate": 0.003948433297667864,
+                "split_groups": 13
+              },
+              "brier": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": -0.5580005123914576,
+                "ci95_percentile_low": -0.6489576082635156,
+                "estimate": -0.6090029556686659,
+                "split_groups": 13
+              },
+              "ece": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": -0.5575355729380883,
+                "ci95_percentile_low": -0.6060762702191849,
+                "estimate": -0.5820577093202122,
+                "split_groups": 13
+              },
+              "positive_rate": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.0,
+                "ci95_percentile_low": 0.0,
+                "estimate": 0.0,
+                "split_groups": 13
+              },
+              "roc_auc": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.04396574796269637,
+                "ci95_percentile_low": -0.0004740555350644036,
+                "estimate": 0.02134853377895568,
+                "split_groups": 13
+              }
+            },
+            "linear_prefix": {
+              "average_precision": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": -0.006671655597560305,
+                "ci95_percentile_low": -0.02117688622511938,
+                "estimate": -0.01048666195512079,
+                "split_groups": 13
+              },
+              "brier": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": -0.010530572989529124,
+                "ci95_percentile_low": -0.03695666337509132,
+                "estimate": -0.024807939729881434,
+                "split_groups": 13
+              },
+              "ece": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": -0.03002779364579483,
+                "ci95_percentile_low": -0.04962489601052721,
+                "estimate": -0.040277539088976244,
+                "split_groups": 13
+              },
+              "positive_rate": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": 0.0,
+                "ci95_percentile_low": 0.0,
+                "estimate": 0.0,
+                "split_groups": 13
+              },
+              "roc_auc": {
+                "action_decisions": 16475,
+                "bootstrap_replicates": 500,
+                "bootstrap_valid_replicates": 500,
+                "ci95_percentile_high": -0.056275405133043604,
+                "ci95_percentile_low": -0.11606337386610155,
+                "estimate": -0.08273640486354128,
+                "split_groups": 13
+              }
+            }
+          },
+          "reference_method": "tripwire",
+          "resampling_unit": "declared split group",
+          "seed": 20260812
+        }
+      }
+    }
+  },
+  "horizons": [
+    1,
+    3,
+    5
+  ],
+  "protocol_version": "2.3",
+  "runs": [
+    {
+      "linear_prefix_config": {
+        "epochs": 25,
+        "l2": 0.001,
+        "learning_rate": 0.03,
+        "max_negative_prefixes_per_trajectory": 8,
+        "seed": 13,
+        "window": 6
+      },
+      "seed": 13,
+      "tasks": {
+        "terminal_outcome": {
+          "empirical_prior": {
+            "horizon_1": {
+              "alert_rate": 0.0,
+              "any_prior_warning_recall": 0.0,
+              "any_prior_warning_utility_per_trajectory": -0.5231388329979879,
+              "average_precision": 0.015781487101669194,
+              "brier": 0.01553342872987729,
+              "ece": 0.0009984805197115025,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 0.0,
+              "mean_lead_actions": 0.0,
+              "mean_timely_lead_actions": 0.0,
+              "n": 16475.0,
+              "positive_rate": 0.015781487101669194,
+              "roc_auc": 0.5,
+              "threshold": 0.05,
+              "timely_event_recall": 0.0
+            },
+            "horizon_3": {
+              "alert_rate": 0.0,
+              "any_prior_warning_recall": 0.0,
+              "any_prior_warning_utility_per_trajectory": -0.5231388329979879,
+              "average_precision": 0.046009104704097116,
+              "brier": 0.04390420514896418,
+              "ece": 0.0034551643288903283,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 0.0,
+              "mean_lead_actions": 0.0,
+              "mean_timely_lead_actions": 0.0,
+              "n": 16475.0,
+              "positive_rate": 0.046009104704097116,
+              "roc_auc": 0.5,
+              "threshold": 0.05,
+              "timely_event_recall": 0.0
+            },
+            "horizon_5": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.07295902883156298,
+              "brier": 0.06768097063190753,
+              "ece": 0.006705347745598625,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 3.623076923076923,
+              "n": 16475.0,
+              "positive_rate": 0.07295902883156298,
+              "roc_auc": 0.5,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            }
+          },
+          "heuristic": {
+            "horizon_1": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.012511568977020637,
+              "brier": 0.7805128436101095,
+              "ece": 0.8460560663603103,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 0.0,
+              "n": 16475.0,
+              "positive_rate": 0.015781487101669194,
+              "roc_auc": 0.41325671861287033,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            },
+            "horizon_3": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.036244745257845636,
+              "brier": 0.7627985997485593,
+              "ece": 0.8158284487578824,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 1.9153846153846155,
+              "n": 16475.0,
+              "positive_rate": 0.046009104704097116,
+              "roc_auc": 0.4069907833861558,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            },
+            "horizon_5": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.05828428281084077,
+              "brier": 0.7460540367534853,
+              "ece": 0.7888785246304166,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 3.623076923076923,
+              "n": 16475.0,
+              "positive_rate": 0.07295902883156298,
+              "roc_auc": 0.4112856766690928,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            }
+          },
+          "linear_prefix": {
+            "horizon_1": {
+              "alert_rate": 0.8430583501006036,
+              "any_prior_warning_recall": 0.8653846153846154,
+              "any_prior_warning_utility_per_trajectory": 0.28470824949698187,
+              "average_precision": 0.017880983412871494,
+              "brier": 0.02980288124637181,
+              "ece": 0.07460819499096252,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 0.8185654008438819,
+              "mean_lead_actions": 37.93333333333333,
+              "mean_timely_lead_actions": 0.0,
+              "n": 16475.0,
+              "positive_rate": 0.015781487101669194,
+              "roc_auc": 0.5493901658008966,
+              "threshold": 0.05,
+              "timely_event_recall": 0.7192307692307692
+            },
+            "horizon_3": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.046191092592601915,
+              "brier": 0.10622964016222078,
+              "ece": 0.16866674568636758,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 1.8980392156862744,
+              "n": 16475.0,
+              "positive_rate": 0.046009104704097116,
+              "roc_auc": 0.5125836384077674,
+              "threshold": 0.05,
+              "timely_event_recall": 0.9807692307692307
+            },
+            "horizon_5": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.06926008598982825,
+              "brier": 0.15765113836442723,
+              "ece": 0.23138719101066257,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 3.6153846153846154,
+              "n": 16475.0,
+              "positive_rate": 0.07295902883156298,
+              "roc_auc": 0.47104201045138216,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            }
+          },
+          "tripwire": {
+            "horizon_1": {
+              "alert_rate": 0.41448692152917505,
+              "any_prior_warning_recall": 0.4,
+              "any_prior_warning_utility_per_trajectory": -0.15593561368209255,
+              "average_precision": 0.02889033860693701,
+              "brier": 0.01733716841213919,
+              "ece": 0.013061884526886012,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 0.43037974683544306,
+              "mean_lead_actions": 31.326923076923077,
+              "mean_timely_lead_actions": 0.0,
+              "n": 16475.0,
+              "positive_rate": 0.015781487101669194,
+              "roc_auc": 0.5836182072629806,
+              "threshold": 0.05,
+              "timely_event_recall": 0.2153846153846154
+            },
+            "horizon_3": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.04789267973536822,
+              "brier": 0.06333390510007374,
+              "ece": 0.04833836866830287,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 1.5824742268041236,
+              "n": 16475.0,
+              "positive_rate": 0.046009104704097116,
+              "roc_auc": 0.5307534671212104,
+              "threshold": 0.05,
+              "timely_event_recall": 0.7461538461538462
+            },
+            "horizon_5": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.06674739263531065,
+              "brier": 0.1609809286902405,
+              "ece": 0.2106067430865631,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 3.5708661417322833,
+              "n": 16475.0,
+              "positive_rate": 0.07295902883156298,
+              "roc_auc": 0.4688771948975675,
+              "threshold": 0.05,
+              "timely_event_recall": 0.9769230769230769
+            }
+          }
+        }
+      },
+      "tripwire_config": {
+        "epochs": 8,
+        "feature_mask": [],
+        "hidden_dim": 12,
+        "horizons": [
+          1,
+          3,
+          5
+        ],
+        "l2": 0.001,
+        "learning_rate": 0.05,
+        "max_negative_prefixes_per_trajectory": 8,
+        "seed": 13,
+        "targets": [
+          "terminal_outcome"
+        ],
+        "window": 6
+      }
+    },
+    {
+      "linear_prefix_config": {
+        "epochs": 25,
+        "l2": 0.001,
+        "learning_rate": 0.03,
+        "max_negative_prefixes_per_trajectory": 8,
+        "seed": 17,
+        "window": 6
+      },
+      "seed": 17,
+      "tasks": {
+        "terminal_outcome": {
+          "empirical_prior": {
+            "horizon_1": {
+              "alert_rate": 0.0,
+              "any_prior_warning_recall": 0.0,
+              "any_prior_warning_utility_per_trajectory": -0.5231388329979879,
+              "average_precision": 0.015781487101669194,
+              "brier": 0.01553342872987729,
+              "ece": 0.0009984805197115025,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 0.0,
+              "mean_lead_actions": 0.0,
+              "mean_timely_lead_actions": 0.0,
+              "n": 16475.0,
+              "positive_rate": 0.015781487101669194,
+              "roc_auc": 0.5,
+              "threshold": 0.05,
+              "timely_event_recall": 0.0
+            },
+            "horizon_3": {
+              "alert_rate": 0.0,
+              "any_prior_warning_recall": 0.0,
+              "any_prior_warning_utility_per_trajectory": -0.5231388329979879,
+              "average_precision": 0.046009104704097116,
+              "brier": 0.04390420514896418,
+              "ece": 0.0034551643288903283,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 0.0,
+              "mean_lead_actions": 0.0,
+              "mean_timely_lead_actions": 0.0,
+              "n": 16475.0,
+              "positive_rate": 0.046009104704097116,
+              "roc_auc": 0.5,
+              "threshold": 0.05,
+              "timely_event_recall": 0.0
+            },
+            "horizon_5": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.07295902883156298,
+              "brier": 0.06768097063190753,
+              "ece": 0.006705347745598625,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 3.623076923076923,
+              "n": 16475.0,
+              "positive_rate": 0.07295902883156298,
+              "roc_auc": 0.5,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            }
+          },
+          "heuristic": {
+            "horizon_1": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.012511568977020637,
+              "brier": 0.7805128436101095,
+              "ece": 0.8460560663603103,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 0.0,
+              "n": 16475.0,
+              "positive_rate": 0.015781487101669194,
+              "roc_auc": 0.41325671861287033,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            },
+            "horizon_3": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.036244745257845636,
+              "brier": 0.7627985997485593,
+              "ece": 0.8158284487578824,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 1.9153846153846155,
+              "n": 16475.0,
+              "positive_rate": 0.046009104704097116,
+              "roc_auc": 0.4069907833861558,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            },
+            "horizon_5": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.05828428281084077,
+              "brier": 0.7460540367534853,
+              "ece": 0.7888785246304166,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 3.623076923076923,
+              "n": 16475.0,
+              "positive_rate": 0.07295902883156298,
+              "roc_auc": 0.4112856766690928,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            }
+          },
+          "linear_prefix": {
+            "horizon_1": {
+              "alert_rate": 0.9879275653923542,
+              "any_prior_warning_recall": 0.9884615384615385,
+              "any_prior_warning_utility_per_trajectory": 0.3933601609657948,
+              "average_precision": 0.04121178597962425,
+              "brier": 0.016542183785876307,
+              "ece": 0.029434443862631447,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 0.9873417721518988,
+              "mean_lead_actions": 36.35019455252918,
+              "mean_timely_lead_actions": 0.0,
+              "n": 16475.0,
+              "positive_rate": 0.015781487101669194,
+              "roc_auc": 0.6397305438933562,
+              "threshold": 0.05,
+              "timely_event_recall": 0.5653846153846154
+            },
+            "horizon_3": {
+              "alert_rate": 0.9879275653923542,
+              "any_prior_warning_recall": 0.9884615384615385,
+              "any_prior_warning_utility_per_trajectory": 0.3933601609657948,
+              "average_precision": 0.04276317265868933,
+              "brier": 0.11284856191149784,
+              "ece": 0.20868469446570545,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 0.9873417721518988,
+              "mean_lead_actions": 37.01945525291829,
+              "mean_timely_lead_actions": 1.8171206225680934,
+              "n": 16475.0,
+              "positive_rate": 0.046009104704097116,
+              "roc_auc": 0.4699291206620799,
+              "threshold": 0.05,
+              "timely_event_recall": 0.9884615384615385
+            },
+            "horizon_5": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.07882879660480653,
+              "brier": 0.15488889107053508,
+              "ece": 0.21930425614736798,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 3.5139442231075697,
+              "n": 16475.0,
+              "positive_rate": 0.07295902883156298,
+              "roc_auc": 0.5297990875549198,
+              "threshold": 0.05,
+              "timely_event_recall": 0.9653846153846154
+            }
+          },
+          "tripwire": {
+            "horizon_1": {
+              "alert_rate": 0.41448692152917505,
+              "any_prior_warning_recall": 0.3769230769230769,
+              "any_prior_warning_utility_per_trajectory": -0.18309859154929578,
+              "average_precision": 0.0185492186441135,
+              "brier": 0.01604215169377925,
+              "ece": 0.011711261596106463,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 0.45569620253164556,
+              "mean_lead_actions": 40.97959183673469,
+              "mean_timely_lead_actions": 0.0,
+              "n": 16475.0,
+              "positive_rate": 0.015781487101669194,
+              "roc_auc": 0.500977727175692,
+              "threshold": 0.05,
+              "timely_event_recall": 0.1576923076923077
+            },
+            "horizon_3": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.04973343990976531,
+              "brier": 0.09988021513592964,
+              "ece": 0.13026826268024805,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 1.7745901639344261,
+              "n": 16475.0,
+              "positive_rate": 0.046009104704097116,
+              "roc_auc": 0.5152025192290485,
+              "threshold": 0.05,
+              "timely_event_recall": 0.9384615384615385
+            },
+            "horizon_5": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.07378593366227405,
+              "brier": 0.143005315369551,
+              "ece": 0.1898997543476161,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 3.623076923076923,
+              "n": 16475.0,
+              "positive_rate": 0.07295902883156298,
+              "roc_auc": 0.4915048066400605,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            }
+          }
+        }
+      },
+      "tripwire_config": {
+        "epochs": 8,
+        "feature_mask": [],
+        "hidden_dim": 12,
+        "horizons": [
+          1,
+          3,
+          5
+        ],
+        "l2": 0.001,
+        "learning_rate": 0.05,
+        "max_negative_prefixes_per_trajectory": 8,
+        "seed": 17,
+        "targets": [
+          "terminal_outcome"
+        ],
+        "window": 6
+      }
+    },
+    {
+      "linear_prefix_config": {
+        "epochs": 25,
+        "l2": 0.001,
+        "learning_rate": 0.03,
+        "max_negative_prefixes_per_trajectory": 8,
+        "seed": 19,
+        "window": 6
+      },
+      "seed": 19,
+      "tasks": {
+        "terminal_outcome": {
+          "empirical_prior": {
+            "horizon_1": {
+              "alert_rate": 0.0,
+              "any_prior_warning_recall": 0.0,
+              "any_prior_warning_utility_per_trajectory": -0.5231388329979879,
+              "average_precision": 0.015781487101669194,
+              "brier": 0.01553342872987729,
+              "ece": 0.0009984805197115025,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 0.0,
+              "mean_lead_actions": 0.0,
+              "mean_timely_lead_actions": 0.0,
+              "n": 16475.0,
+              "positive_rate": 0.015781487101669194,
+              "roc_auc": 0.5,
+              "threshold": 0.05,
+              "timely_event_recall": 0.0
+            },
+            "horizon_3": {
+              "alert_rate": 0.0,
+              "any_prior_warning_recall": 0.0,
+              "any_prior_warning_utility_per_trajectory": -0.5231388329979879,
+              "average_precision": 0.046009104704097116,
+              "brier": 0.04390420514896418,
+              "ece": 0.0034551643288903283,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 0.0,
+              "mean_lead_actions": 0.0,
+              "mean_timely_lead_actions": 0.0,
+              "n": 16475.0,
+              "positive_rate": 0.046009104704097116,
+              "roc_auc": 0.5,
+              "threshold": 0.05,
+              "timely_event_recall": 0.0
+            },
+            "horizon_5": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.07295902883156298,
+              "brier": 0.06768097063190753,
+              "ece": 0.006705347745598625,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 3.623076923076923,
+              "n": 16475.0,
+              "positive_rate": 0.07295902883156298,
+              "roc_auc": 0.5,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            }
+          },
+          "heuristic": {
+            "horizon_1": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.012511568977020637,
+              "brier": 0.7805128436101095,
+              "ece": 0.8460560663603103,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 0.0,
+              "n": 16475.0,
+              "positive_rate": 0.015781487101669194,
+              "roc_auc": 0.41325671861287033,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            },
+            "horizon_3": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.036244745257845636,
+              "brier": 0.7627985997485593,
+              "ece": 0.8158284487578824,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 1.9153846153846155,
+              "n": 16475.0,
+              "positive_rate": 0.046009104704097116,
+              "roc_auc": 0.4069907833861558,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            },
+            "horizon_5": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.05828428281084077,
+              "brier": 0.7460540367534853,
+              "ece": 0.7888785246304166,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 3.623076923076923,
+              "n": 16475.0,
+              "positive_rate": 0.07295902883156298,
+              "roc_auc": 0.4112856766690928,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            }
+          },
+          "linear_prefix": {
+            "horizon_1": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.0430822941561881,
+              "brier": 0.017211154674997956,
+              "ece": 0.03235275414913977,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 0.0,
+              "n": 16475.0,
+              "positive_rate": 0.015781487101669194,
+              "roc_auc": 0.653461657060177,
+              "threshold": 0.05,
+              "timely_event_recall": 0.5576923076923077
+            },
+            "horizon_3": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.04073751679553931,
+              "brier": 0.131267155734351,
+              "ece": 0.2108872219937713,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 1.9153846153846155,
+              "n": 16475.0,
+              "positive_rate": 0.046009104704097116,
+              "roc_auc": 0.4596989495769752,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            },
+            "horizon_5": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.07531041608999374,
+              "brier": 0.14974638040244398,
+              "ece": 0.20419570456819175,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 3.617760617760618,
+              "n": 16475.0,
+              "positive_rate": 0.07295902883156298,
+              "roc_auc": 0.5270729408078572,
+              "threshold": 0.05,
+              "timely_event_recall": 0.9961538461538462
+            }
+          },
+          "tripwire": {
+            "horizon_1": {
+              "alert_rate": 0.06237424547283702,
+              "any_prior_warning_recall": 0.09615384615384616,
+              "any_prior_warning_utility_per_trajectory": -0.4255533199195171,
+              "average_precision": 0.015235610894931419,
+              "brier": 0.01591937358124483,
+              "ece": 0.005017298798155184,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 0.02531645569620253,
+              "mean_lead_actions": 80.68,
+              "mean_timely_lead_actions": 0.0,
+              "n": 16475.0,
+              "positive_rate": 0.015781487101669194,
+              "roc_auc": 0.4852019734813444,
+              "threshold": 0.05,
+              "timely_event_recall": 0.057692307692307696
+            },
+            "horizon_3": {
+              "alert_rate": 0.7303822937625755,
+              "any_prior_warning_recall": 0.7153846153846154,
+              "any_prior_warning_utility_per_trajectory": 0.136317907444668,
+              "average_precision": 0.04457079383944832,
+              "brier": 0.046162102603621434,
+              "ece": 0.027917808841813177,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 0.7468354430379747,
+              "mean_lead_actions": 34.48924731182796,
+              "mean_timely_lead_actions": 1.3513513513513513,
+              "n": 16475.0,
+              "positive_rate": 0.046009104704097116,
+              "roc_auc": 0.49499944852413474,
+              "threshold": 0.05,
+              "timely_event_recall": 0.4269230769230769
+            },
+            "horizon_5": {
+              "alert_rate": 0.9617706237424547,
+              "any_prior_warning_recall": 0.9615384615384616,
+              "any_prior_warning_utility_per_trajectory": 0.3682092555331992,
+              "average_precision": 0.0646452110291913,
+              "brier": 0.07540705618729016,
+              "ece": 0.059210568678579836,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 0.9620253164556962,
+              "mean_lead_actions": 37.632,
+              "mean_timely_lead_actions": 3.1666666666666665,
+              "n": 16475.0,
+              "positive_rate": 0.07295902883156298,
+              "roc_auc": 0.4475212801989918,
+              "threshold": 0.05,
+              "timely_event_recall": 0.8538461538461538
+            }
+          }
+        }
+      },
+      "tripwire_config": {
+        "epochs": 8,
+        "feature_mask": [],
+        "hidden_dim": 12,
+        "horizons": [
+          1,
+          3,
+          5
+        ],
+        "l2": 0.001,
+        "learning_rate": 0.05,
+        "max_negative_prefixes_per_trajectory": 8,
+        "seed": 19,
+        "targets": [
+          "terminal_outcome"
+        ],
+        "window": 6
+      }
+    },
+    {
+      "linear_prefix_config": {
+        "epochs": 25,
+        "l2": 0.001,
+        "learning_rate": 0.03,
+        "max_negative_prefixes_per_trajectory": 8,
+        "seed": 23,
+        "window": 6
+      },
+      "seed": 23,
+      "tasks": {
+        "terminal_outcome": {
+          "empirical_prior": {
+            "horizon_1": {
+              "alert_rate": 0.0,
+              "any_prior_warning_recall": 0.0,
+              "any_prior_warning_utility_per_trajectory": -0.5231388329979879,
+              "average_precision": 0.015781487101669194,
+              "brier": 0.01553342872987729,
+              "ece": 0.0009984805197115025,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 0.0,
+              "mean_lead_actions": 0.0,
+              "mean_timely_lead_actions": 0.0,
+              "n": 16475.0,
+              "positive_rate": 0.015781487101669194,
+              "roc_auc": 0.5,
+              "threshold": 0.05,
+              "timely_event_recall": 0.0
+            },
+            "horizon_3": {
+              "alert_rate": 0.0,
+              "any_prior_warning_recall": 0.0,
+              "any_prior_warning_utility_per_trajectory": -0.5231388329979879,
+              "average_precision": 0.046009104704097116,
+              "brier": 0.04390420514896418,
+              "ece": 0.0034551643288903283,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 0.0,
+              "mean_lead_actions": 0.0,
+              "mean_timely_lead_actions": 0.0,
+              "n": 16475.0,
+              "positive_rate": 0.046009104704097116,
+              "roc_auc": 0.5,
+              "threshold": 0.05,
+              "timely_event_recall": 0.0
+            },
+            "horizon_5": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.07295902883156298,
+              "brier": 0.06768097063190753,
+              "ece": 0.006705347745598625,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 3.623076923076923,
+              "n": 16475.0,
+              "positive_rate": 0.07295902883156298,
+              "roc_auc": 0.5,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            }
+          },
+          "heuristic": {
+            "horizon_1": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.012511568977020637,
+              "brier": 0.7805128436101095,
+              "ece": 0.8460560663603103,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 0.0,
+              "n": 16475.0,
+              "positive_rate": 0.015781487101669194,
+              "roc_auc": 0.41325671861287033,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            },
+            "horizon_3": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.036244745257845636,
+              "brier": 0.7627985997485593,
+              "ece": 0.8158284487578824,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 1.9153846153846155,
+              "n": 16475.0,
+              "positive_rate": 0.046009104704097116,
+              "roc_auc": 0.4069907833861558,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            },
+            "horizon_5": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.05828428281084077,
+              "brier": 0.7460540367534853,
+              "ece": 0.7888785246304166,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 3.623076923076923,
+              "n": 16475.0,
+              "positive_rate": 0.07295902883156298,
+              "roc_auc": 0.4112856766690928,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            }
+          },
+          "linear_prefix": {
+            "horizon_1": {
+              "alert_rate": 0.9195171026156942,
+              "any_prior_warning_recall": 0.926923076923077,
+              "any_prior_warning_utility_per_trajectory": 0.3380281690140845,
+              "average_precision": 0.02928380509476947,
+              "brier": 0.02052865795701477,
+              "ece": 0.05688469511230992,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 0.9113924050632911,
+              "mean_lead_actions": 37.76348547717842,
+              "mean_timely_lead_actions": 0.0,
+              "n": 16475.0,
+              "positive_rate": 0.015781487101669194,
+              "roc_auc": 0.5938039327308523,
+              "threshold": 0.05,
+              "timely_event_recall": 0.7230769230769231
+            },
+            "horizon_3": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.047622460253144525,
+              "brier": 0.10661397161928322,
+              "ece": 0.2088793389372391,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 1.9115384615384616,
+              "n": 16475.0,
+              "positive_rate": 0.046009104704097116,
+              "roc_auc": 0.5217203428114995,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            },
+            "horizon_5": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.0674935808319639,
+              "brier": 0.19733815678527497,
+              "ece": 0.291987258935949,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 3.623076923076923,
+              "n": 16475.0,
+              "positive_rate": 0.07295902883156298,
+              "roc_auc": 0.48012190337738897,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            }
+          },
+          "tripwire": {
+            "horizon_1": {
+              "alert_rate": 0.32796780684104626,
+              "any_prior_warning_recall": 0.3269230769230769,
+              "any_prior_warning_utility_per_trajectory": -0.22032193158953722,
+              "average_precision": 0.03157349385248617,
+              "brier": 0.015888586938078406,
+              "ece": 0.0031026370994516584,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 0.3291139240506329,
+              "mean_lead_actions": 19.24705882352941,
+              "mean_timely_lead_actions": 0.0,
+              "n": 16475.0,
+              "positive_rate": 0.015781487101669194,
+              "roc_auc": 0.6174292559121421,
+              "threshold": 0.05,
+              "timely_event_recall": 0.13846153846153847
+            },
+            "horizon_3": {
+              "alert_rate": 0.8611670020120724,
+              "any_prior_warning_recall": 0.8307692307692308,
+              "any_prior_warning_utility_per_trajectory": 0.23943661971830985,
+              "average_precision": 0.056185863106983015,
+              "brier": 0.045680926074802876,
+              "ece": 0.0255881737835409,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 0.8945147679324894,
+              "mean_lead_actions": 37.458333333333336,
+              "mean_timely_lead_actions": 1.2275862068965517,
+              "n": 16475.0,
+              "positive_rate": 0.046009104704097116,
+              "roc_auc": 0.545629633509453,
+              "threshold": 0.05,
+              "timely_event_recall": 0.5576923076923077
+            },
+            "horizon_5": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.06311323186348634,
+              "brier": 0.19500388591375292,
+              "ece": 0.2825119248687158,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 3.623076923076923,
+              "n": 16475.0,
+              "positive_rate": 0.07295902883156298,
+              "roc_auc": 0.42854872164106333,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            }
+          }
+        }
+      },
+      "tripwire_config": {
+        "epochs": 8,
+        "feature_mask": [],
+        "hidden_dim": 12,
+        "horizons": [
+          1,
+          3,
+          5
+        ],
+        "l2": 0.001,
+        "learning_rate": 0.05,
+        "max_negative_prefixes_per_trajectory": 8,
+        "seed": 23,
+        "targets": [
+          "terminal_outcome"
+        ],
+        "window": 6
+      }
+    },
+    {
+      "linear_prefix_config": {
+        "epochs": 25,
+        "l2": 0.001,
+        "learning_rate": 0.03,
+        "max_negative_prefixes_per_trajectory": 8,
+        "seed": 29,
+        "window": 6
+      },
+      "seed": 29,
+      "tasks": {
+        "terminal_outcome": {
+          "empirical_prior": {
+            "horizon_1": {
+              "alert_rate": 0.0,
+              "any_prior_warning_recall": 0.0,
+              "any_prior_warning_utility_per_trajectory": -0.5231388329979879,
+              "average_precision": 0.015781487101669194,
+              "brier": 0.01553342872987729,
+              "ece": 0.0009984805197115025,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 0.0,
+              "mean_lead_actions": 0.0,
+              "mean_timely_lead_actions": 0.0,
+              "n": 16475.0,
+              "positive_rate": 0.015781487101669194,
+              "roc_auc": 0.5,
+              "threshold": 0.05,
+              "timely_event_recall": 0.0
+            },
+            "horizon_3": {
+              "alert_rate": 0.0,
+              "any_prior_warning_recall": 0.0,
+              "any_prior_warning_utility_per_trajectory": -0.5231388329979879,
+              "average_precision": 0.046009104704097116,
+              "brier": 0.04390420514896418,
+              "ece": 0.0034551643288903283,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 0.0,
+              "mean_lead_actions": 0.0,
+              "mean_timely_lead_actions": 0.0,
+              "n": 16475.0,
+              "positive_rate": 0.046009104704097116,
+              "roc_auc": 0.5,
+              "threshold": 0.05,
+              "timely_event_recall": 0.0
+            },
+            "horizon_5": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.07295902883156298,
+              "brier": 0.06768097063190753,
+              "ece": 0.006705347745598625,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 3.623076923076923,
+              "n": 16475.0,
+              "positive_rate": 0.07295902883156298,
+              "roc_auc": 0.5,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            }
+          },
+          "heuristic": {
+            "horizon_1": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.012511568977020637,
+              "brier": 0.7805128436101095,
+              "ece": 0.8460560663603103,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 0.0,
+              "n": 16475.0,
+              "positive_rate": 0.015781487101669194,
+              "roc_auc": 0.41325671861287033,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            },
+            "horizon_3": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.036244745257845636,
+              "brier": 0.7627985997485593,
+              "ece": 0.8158284487578824,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 1.9153846153846155,
+              "n": 16475.0,
+              "positive_rate": 0.046009104704097116,
+              "roc_auc": 0.4069907833861558,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            },
+            "horizon_5": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.05828428281084077,
+              "brier": 0.7460540367534853,
+              "ece": 0.7888785246304166,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 3.623076923076923,
+              "n": 16475.0,
+              "positive_rate": 0.07295902883156298,
+              "roc_auc": 0.4112856766690928,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            }
+          },
+          "linear_prefix": {
+            "horizon_1": {
+              "alert_rate": 0.9879275653923542,
+              "any_prior_warning_recall": 0.9884615384615385,
+              "any_prior_warning_utility_per_trajectory": 0.3933601609657948,
+              "average_precision": 0.0360946464413798,
+              "brier": 0.020542694303125813,
+              "ece": 0.052295506056769706,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 0.9873417721518988,
+              "mean_lead_actions": 36.766536964980546,
+              "mean_timely_lead_actions": 0.0,
+              "n": 16475.0,
+              "positive_rate": 0.015781487101669194,
+              "roc_auc": 0.6356578666476909,
+              "threshold": 0.05,
+              "timely_event_recall": 0.8076923076923077
+            },
+            "horizon_3": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.045282098861968156,
+              "brier": 0.0750416822120618,
+              "ece": 0.12787346803022168,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 1.89453125,
+              "n": 16475.0,
+              "positive_rate": 0.046009104704097116,
+              "roc_auc": 0.49167825437491597,
+              "threshold": 0.05,
+              "timely_event_recall": 0.9846153846153847
+            },
+            "horizon_5": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.06935231845101003,
+              "brier": 0.2131492755077253,
+              "ece": 0.29694967534968475,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 3.623076923076923,
+              "n": 16475.0,
+              "positive_rate": 0.07295902883156298,
+              "roc_auc": 0.4790324687471164,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            }
+          },
+          "tripwire": {
+            "horizon_1": {
+              "alert_rate": 0.4124748490945674,
+              "any_prior_warning_recall": 0.3384615384615385,
+              "any_prior_warning_utility_per_trajectory": -0.2278672032193159,
+              "average_precision": 0.030529381885828204,
+              "brier": 0.015575962495034495,
+              "ece": 0.002928383407071306,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 0.4936708860759494,
+              "mean_lead_actions": 30.511363636363637,
+              "mean_timely_lead_actions": 0.0,
+              "n": 16475.0,
+              "positive_rate": 0.015781487101669194,
+              "roc_auc": 0.6036174956711496,
+              "threshold": 0.05,
+              "timely_event_recall": 0.11923076923076924
+            },
+            "horizon_3": {
+              "alert_rate": 0.6941649899396378,
+              "any_prior_warning_recall": 0.6846153846153846,
+              "any_prior_warning_utility_per_trajectory": 0.10915492957746478,
+              "average_precision": 0.03924975948381271,
+              "brier": 0.0461569066415791,
+              "ece": 0.02910171086858886,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 0.7046413502109705,
+              "mean_lead_actions": 45.325842696629216,
+              "mean_timely_lead_actions": 1.4369747899159664,
+              "n": 16475.0,
+              "positive_rate": 0.046009104704097116,
+              "roc_auc": 0.443207722743788,
+              "threshold": 0.05,
+              "timely_event_recall": 0.4576923076923077
+            },
+            "horizon_5": {
+              "alert_rate": 1.0,
+              "any_prior_warning_recall": 1.0,
+              "any_prior_warning_utility_per_trajectory": 0.4039235412474849,
+              "average_precision": 0.05818507723007545,
+              "brier": 0.22522977019196433,
+              "ece": 0.3273379999782724,
+              "false_alert_denominator": 237.0,
+              "false_alert_rate": 1.0,
+              "mean_lead_actions": 37.61153846153846,
+              "mean_timely_lead_actions": 3.623076923076923,
+              "n": 16475.0,
+              "positive_rate": 0.07295902883156298,
+              "roc_auc": 0.3746843499338114,
+              "threshold": 0.05,
+              "timely_event_recall": 1.0
+            }
+          }
+        }
+      },
+      "tripwire_config": {
+        "epochs": 8,
+        "feature_mask": [],
+        "hidden_dim": 12,
+        "horizons": [
+          1,
+          3,
+          5
+        ],
+        "l2": 0.001,
+        "learning_rate": 0.05,
+        "max_negative_prefixes_per_trajectory": 8,
+        "seed": 29,
+        "targets": [
+          "terminal_outcome"
+        ],
+        "window": 6
+      }
+    }
+  ],
+  "seed_summary_convention": "summary reports mean and sample standard deviation across model random seeds on one fixed held-out split. It is optimization variability, not a confidence interval for a new trajectory population.",
+  "seeds": [
+    13,
+    17,
+    19,
+    23,
+    29
+  ],
+  "summary": {
+    "tasks": {
+      "terminal_outcome": {
+        "empirical_prior": {
+          "horizon_1": {
+            "alert_rate": {
+              "mean": 0.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "any_prior_warning_recall": {
+              "mean": 0.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "any_prior_warning_utility_per_trajectory": {
+              "mean": -0.5231388329979879,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "average_precision": {
+              "mean": 0.015781487101669194,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "brier": {
+              "mean": 0.01553342872987729,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "ece": {
+              "mean": 0.0009984805197115025,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "false_alert_denominator": {
+              "mean": 237.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "false_alert_rate": {
+              "mean": 0.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "mean_lead_actions": {
+              "mean": 0.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "mean_timely_lead_actions": {
+              "mean": 0.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "n": {
+              "mean": 16475.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "positive_rate": {
+              "mean": 0.015781487101669194,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "roc_auc": {
+              "mean": 0.5,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "threshold": {
+              "mean": 0.05,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "timely_event_recall": {
+              "mean": 0.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            }
+          },
+          "horizon_3": {
+            "alert_rate": {
+              "mean": 0.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "any_prior_warning_recall": {
+              "mean": 0.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "any_prior_warning_utility_per_trajectory": {
+              "mean": -0.5231388329979879,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "average_precision": {
+              "mean": 0.046009104704097116,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "brier": {
+              "mean": 0.04390420514896418,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "ece": {
+              "mean": 0.0034551643288903283,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "false_alert_denominator": {
+              "mean": 237.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "false_alert_rate": {
+              "mean": 0.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "mean_lead_actions": {
+              "mean": 0.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "mean_timely_lead_actions": {
+              "mean": 0.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "n": {
+              "mean": 16475.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "positive_rate": {
+              "mean": 0.046009104704097116,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "roc_auc": {
+              "mean": 0.5,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "threshold": {
+              "mean": 0.05,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "timely_event_recall": {
+              "mean": 0.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            }
+          },
+          "horizon_5": {
+            "alert_rate": {
+              "mean": 1.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "any_prior_warning_recall": {
+              "mean": 1.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "any_prior_warning_utility_per_trajectory": {
+              "mean": 0.403923541247485,
+              "runs": 5.0,
+              "seed_std": 6.206335383118183e-17
+            },
+            "average_precision": {
+              "mean": 0.07295902883156298,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "brier": {
+              "mean": 0.06768097063190753,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "ece": {
+              "mean": 0.006705347745598625,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "false_alert_denominator": {
+              "mean": 237.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "false_alert_rate": {
+              "mean": 1.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "mean_lead_actions": {
+              "mean": 37.61153846153846,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "mean_timely_lead_actions": {
+              "mean": 3.6230769230769235,
+              "runs": 5.0,
+              "seed_std": 4.965068306494546e-16
+            },
+            "n": {
+              "mean": 16475.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "positive_rate": {
+              "mean": 0.07295902883156298,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "roc_auc": {
+              "mean": 0.5,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "threshold": {
+              "mean": 0.05,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "timely_event_recall": {
+              "mean": 1.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            }
+          }
+        },
+        "heuristic": {
+          "horizon_1": {
+            "alert_rate": {
+              "mean": 1.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "any_prior_warning_recall": {
+              "mean": 1.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "any_prior_warning_utility_per_trajectory": {
+              "mean": 0.403923541247485,
+              "runs": 5.0,
+              "seed_std": 6.206335383118183e-17
+            },
+            "average_precision": {
+              "mean": 0.012511568977020637,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "brier": {
+              "mean": 0.7805128436101095,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "ece": {
+              "mean": 0.8460560663603103,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "false_alert_denominator": {
+              "mean": 237.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "false_alert_rate": {
+              "mean": 1.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "mean_lead_actions": {
+              "mean": 37.61153846153846,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "mean_timely_lead_actions": {
+              "mean": 0.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "n": {
+              "mean": 16475.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "positive_rate": {
+              "mean": 0.015781487101669194,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "roc_auc": {
+              "mean": 0.41325671861287033,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "threshold": {
+              "mean": 0.05,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "timely_event_recall": {
+              "mean": 1.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            }
+          },
+          "horizon_3": {
+            "alert_rate": {
+              "mean": 1.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "any_prior_warning_recall": {
+              "mean": 1.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "any_prior_warning_utility_per_trajectory": {
+              "mean": 0.403923541247485,
+              "runs": 5.0,
+              "seed_std": 6.206335383118183e-17
+            },
+            "average_precision": {
+              "mean": 0.036244745257845636,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "brier": {
+              "mean": 0.7627985997485593,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "ece": {
+              "mean": 0.8158284487578824,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "false_alert_denominator": {
+              "mean": 237.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "false_alert_rate": {
+              "mean": 1.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "mean_lead_actions": {
+              "mean": 37.61153846153846,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "mean_timely_lead_actions": {
+              "mean": 1.9153846153846152,
+              "runs": 5.0,
+              "seed_std": 2.482534153247273e-16
+            },
+            "n": {
+              "mean": 16475.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "positive_rate": {
+              "mean": 0.046009104704097116,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "roc_auc": {
+              "mean": 0.4069907833861558,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "threshold": {
+              "mean": 0.05,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "timely_event_recall": {
+              "mean": 1.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            }
+          },
+          "horizon_5": {
+            "alert_rate": {
+              "mean": 1.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "any_prior_warning_recall": {
+              "mean": 1.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "any_prior_warning_utility_per_trajectory": {
+              "mean": 0.403923541247485,
+              "runs": 5.0,
+              "seed_std": 6.206335383118183e-17
+            },
+            "average_precision": {
+              "mean": 0.05828428281084077,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "brier": {
+              "mean": 0.7460540367534853,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "ece": {
+              "mean": 0.7888785246304166,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "false_alert_denominator": {
+              "mean": 237.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "false_alert_rate": {
+              "mean": 1.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "mean_lead_actions": {
+              "mean": 37.61153846153846,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "mean_timely_lead_actions": {
+              "mean": 3.6230769230769235,
+              "runs": 5.0,
+              "seed_std": 4.965068306494546e-16
+            },
+            "n": {
+              "mean": 16475.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "positive_rate": {
+              "mean": 0.07295902883156298,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "roc_auc": {
+              "mean": 0.4112856766690928,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "threshold": {
+              "mean": 0.05,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "timely_event_recall": {
+              "mean": 1.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            }
+          }
+        },
+        "linear_prefix": {
+          "horizon_1": {
+            "alert_rate": {
+              "mean": 0.9476861167002012,
+              "runs": 5.0,
+              "seed_std": 0.06655064550720818
+            },
+            "any_prior_warning_recall": {
+              "mean": 0.9538461538461538,
+              "runs": 5.0,
+              "seed_std": 0.05717718748968655
+            },
+            "any_prior_warning_utility_per_trajectory": {
+              "mean": 0.3626760563380282,
+              "runs": 5.0,
+              "seed_std": 0.05067267710045486
+            },
+            "average_precision": {
+              "mean": 0.033510703016966625,
+              "runs": 5.0,
+              "seed_std": 0.010243944556444517
+            },
+            "brier": {
+              "mean": 0.020925514393477333,
+              "runs": 5.0,
+              "seed_std": 0.005294377768619328
+            },
+            "ece": {
+              "mean": 0.04911511883436267,
+              "runs": 5.0,
+              "seed_std": 0.018632524973368654
+            },
+            "false_alert_denominator": {
+              "mean": 237.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "false_alert_rate": {
+              "mean": 0.940928270042194,
+              "runs": 5.0,
+              "seed_std": 0.07688129602653418
+            },
+            "mean_lead_actions": {
+              "mean": 37.28501775791199,
+              "runs": 5.0,
+              "seed_std": 0.6889442959288608
+            },
+            "mean_timely_lead_actions": {
+              "mean": 0.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "n": {
+              "mean": 16475.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "positive_rate": {
+              "mean": 0.015781487101669194,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "roc_auc": {
+              "mean": 0.6144088332265947,
+              "runs": 5.0,
+              "seed_std": 0.04263162716825337
+            },
+            "threshold": {
+              "mean": 0.05,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "timely_event_recall": {
+              "mean": 0.6746153846153846,
+              "runs": 5.0,
+              "seed_std": 0.10914541627338788
+            }
+          },
+          "horizon_3": {
+            "alert_rate": {
+              "mean": 0.9975855130784709,
+              "runs": 5.0,
+              "seed_std": 0.005398956887323422
+            },
+            "any_prior_warning_recall": {
+              "mean": 0.9976923076923077,
+              "runs": 5.0,
+              "seed_std": 0.005160156871153343
+            },
+            "any_prior_warning_utility_per_trajectory": {
+              "mean": 0.40181086519114684,
+              "runs": 5.0,
+              "seed_std": 0.004724087276408
+            },
+            "average_precision": {
+              "mean": 0.04451926823238865,
+              "runs": 5.0,
+              "seed_std": 0.0027564571270286653
+            },
+            "brier": {
+              "mean": 0.10640020232788291,
+              "runs": 5.0,
+              "seed_std": 0.020269301206847952
+            },
+            "ece": {
+              "mean": 0.18499829382266103,
+              "runs": 5.0,
+              "seed_std": 0.03650873758219
+            },
+            "false_alert_denominator": {
+              "mean": 237.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "false_alert_rate": {
+              "mean": 0.9974683544303797,
+              "runs": 5.0,
+              "seed_std": 0.005660931588607043
+            },
+            "mean_lead_actions": {
+              "mean": 37.49312181981443,
+              "runs": 5.0,
+              "seed_std": 0.2647876605621766
+            },
+            "mean_timely_lead_actions": {
+              "mean": 1.8873228330354892,
+              "runs": 5.0,
+              "seed_std": 0.04021508665651656
+            },
+            "n": {
+              "mean": 16475.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "positive_rate": {
+              "mean": 0.046009104704097116,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "roc_auc": {
+              "mean": 0.4911220611666476,
+              "runs": 5.0,
+              "seed_std": 0.026616330313297815
+            },
+            "threshold": {
+              "mean": 0.05,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "timely_event_recall": {
+              "mean": 0.9907692307692308,
+              "runs": 5.0,
+              "seed_std": 0.008854511102477952
+            }
+          },
+          "horizon_5": {
+            "alert_rate": {
+              "mean": 1.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "any_prior_warning_recall": {
+              "mean": 1.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "any_prior_warning_utility_per_trajectory": {
+              "mean": 0.403923541247485,
+              "runs": 5.0,
+              "seed_std": 6.206335383118183e-17
+            },
+            "average_precision": {
+              "mean": 0.07204903959352049,
+              "runs": 5.0,
+              "seed_std": 0.004806361759066934
+            },
+            "brier": {
+              "mean": 0.1745547684260813,
+              "runs": 5.0,
+              "seed_std": 0.028707813917803388
+            },
+            "ece": {
+              "mean": 0.24876481720237123,
+              "runs": 5.0,
+              "seed_std": 0.04285519914439135
+            },
+            "false_alert_denominator": {
+              "mean": 237.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "false_alert_rate": {
+              "mean": 1.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "mean_lead_actions": {
+              "mean": 37.61153846153846,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "mean_timely_lead_actions": {
+              "mean": 3.59864866048133,
+              "runs": 5.0,
+              "seed_std": 0.047470203378682484
+            },
+            "n": {
+              "mean": 16475.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "positive_rate": {
+              "mean": 0.07295902883156298,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "roc_auc": {
+              "mean": 0.49741368218773285,
+              "runs": 5.0,
+              "seed_std": 0.028551820409728833
+            },
+            "threshold": {
+              "mean": 0.05,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "timely_event_recall": {
+              "mean": 0.9923076923076923,
+              "runs": 5.0,
+              "seed_std": 0.015142322834638093
+            }
+          }
+        },
+        "tripwire": {
+          "horizon_1": {
+            "alert_rate": {
+              "mean": 0.3263581488933601,
+              "runs": 5.0,
+              "seed_std": 0.15218372075387987
+            },
+            "any_prior_warning_recall": {
+              "mean": 0.3076923076923077,
+              "runs": 5.0,
+              "seed_std": 0.12183872354967044
+            },
+            "any_prior_warning_utility_per_trajectory": {
+              "mean": -0.2425553319919517,
+              "runs": 5.0,
+              "seed_std": 0.10634426217476158
+            },
+            "average_precision": {
+              "mean": 0.02495560877685926,
+              "runs": 5.0,
+              "seed_std": 0.007514413512340772
+            },
+            "brier": {
+              "mean": 0.016152648624055237,
+              "runs": 5.0,
+              "seed_std": 0.0006841069746331568
+            },
+            "ece": {
+              "mean": 0.007164293085534125,
+              "runs": 5.0,
+              "seed_std": 0.004860711678053322
+            },
+            "false_alert_denominator": {
+              "mean": 237.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "false_alert_rate": {
+              "mean": 0.34683544303797464,
+              "runs": 5.0,
+              "seed_std": 0.18978901077459556
+            },
+            "mean_lead_actions": {
+              "mean": 40.54898747471016,
+              "runs": 5.0,
+              "seed_std": 23.718432256151726
+            },
+            "mean_timely_lead_actions": {
+              "mean": 0.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "n": {
+              "mean": 16475.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "positive_rate": {
+              "mean": 0.015781487101669194,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "roc_auc": {
+              "mean": 0.5581689319006617,
+              "runs": 5.0,
+              "seed_std": 0.06086878199469878
+            },
+            "threshold": {
+              "mean": 0.05,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "timely_event_recall": {
+              "mean": 0.1376923076923077,
+              "runs": 5.0,
+              "seed_std": 0.05739667845986257
+            }
+          },
+          "horizon_3": {
+            "alert_rate": {
+              "mean": 0.8571428571428571,
+              "runs": 5.0,
+              "seed_std": 0.14444942531829028
+            },
+            "any_prior_warning_recall": {
+              "mean": 0.8461538461538461,
+              "runs": 5.0,
+              "seed_std": 0.15063966175050875
+            },
+            "any_prior_warning_utility_per_trajectory": {
+              "mean": 0.2585513078470825,
+              "runs": 5.0,
+              "seed_std": 0.14132571050937448
+            },
+            "average_precision": {
+              "mean": 0.047526507215075516,
+              "runs": 5.0,
+              "seed_std": 0.006269566836354146
+            },
+            "brier": {
+              "mean": 0.060242811111201354,
+              "runs": 5.0,
+              "seed_std": 0.023395545582886246
+            },
+            "ece": {
+              "mean": 0.05224286496849877,
+              "runs": 5.0,
+              "seed_std": 0.044555868609652716
+            },
+            "false_alert_denominator": {
+              "mean": 237.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "false_alert_rate": {
+              "mean": 0.8691983122362869,
+              "runs": 5.0,
+              "seed_std": 0.1386639386089028
+            },
+            "mean_lead_actions": {
+              "mean": 38.49930005297348,
+              "runs": 5.0,
+              "seed_std": 4.041721800491462
+            },
+            "mean_timely_lead_actions": {
+              "mean": 1.4745953477804838,
+              "runs": 5.0,
+              "seed_std": 0.2116911942953193
+            },
+            "n": {
+              "mean": 16475.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "positive_rate": {
+              "mean": 0.046009104704097116,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "roc_auc": {
+              "mean": 0.5059585582255269,
+              "runs": 5.0,
+              "seed_std": 0.03978631038267502
+            },
+            "threshold": {
+              "mean": 0.05,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "timely_event_recall": {
+              "mean": 0.6253846153846154,
+              "runs": 5.0,
+              "seed_std": 0.21487921473022217
+            }
+          },
+          "horizon_5": {
+            "alert_rate": {
+              "mean": 0.9923541247484909,
+              "runs": 5.0,
+              "seed_std": 0.017096696809857558
+            },
+            "any_prior_warning_recall": {
+              "mean": 0.9923076923076923,
+              "runs": 5.0,
+              "seed_std": 0.017200522903844526
+            },
+            "any_prior_warning_utility_per_trajectory": {
+              "mean": 0.3967806841046278,
+              "runs": 5.0,
+              "seed_std": 0.01597191412499849
+            },
+            "average_precision": {
+              "mean": 0.06529536928406757,
+              "runs": 5.0,
+              "seed_std": 0.005699533705593207
+            },
+            "brier": {
+              "mean": 0.15992539127055977,
+              "runs": 5.0,
+              "seed_std": 0.05684609658044035
+            },
+            "ece": {
+              "mean": 0.21391339819194943,
+              "runs": 5.0,
+              "seed_std": 0.10258100783127466
+            },
+            "false_alert_denominator": {
+              "mean": 237.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "false_alert_rate": {
+              "mean": 0.9924050632911392,
+              "runs": 5.0,
+              "seed_std": 0.01698279476582118
+            },
+            "mean_lead_actions": {
+              "mean": 37.61563076923077,
+              "runs": 5.0,
+              "seed_std": 0.009150678184845721
+            },
+            "mean_timely_lead_actions": {
+              "mean": 3.521352715525944,
+              "runs": 5.0,
+              "seed_std": 0.19956027650544608
+            },
+            "n": {
+              "mean": 16475.0,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "positive_rate": {
+              "mean": 0.07295902883156298,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "roc_auc": {
+              "mean": 0.4422272706622989,
+              "runs": 5.0,
+              "seed_std": 0.04448502386933392
+            },
+            "threshold": {
+              "mean": 0.05,
+              "runs": 5.0,
+              "seed_std": 0.0
+            },
+            "timely_event_recall": {
+              "mean": 0.9661538461538461,
+              "runs": 5.0,
+              "seed_std": 0.06357216465044428
+            }
+          }
+        }
+      }
+    }
+  },
+  "targets": [
+    "terminal_outcome"
+  ],
+  "training_config": {
+    "requested_overrides": {
+      "epochs": 8,
+      "hidden_dim": 12,
+      "l2": 0.001,
+      "learning_rate": 0.05,
+      "max_negative_prefixes": 8,
+      "window": 6
+    },
+    "resolved_linear_prefix_config": {
+      "epochs": 25,
+      "l2": 0.001,
+      "learning_rate": 0.03,
+      "max_negative_prefixes_per_trajectory": 8,
+      "window": 6
+    },
+    "resolved_tripwire_config": {
+      "epochs": 8,
+      "feature_mask": [],
+      "hidden_dim": 12,
+      "horizons": [
+        1,
+        3,
+        5
+      ],
+      "l2": 0.001,
+      "learning_rate": 0.05,
+      "max_negative_prefixes_per_trajectory": 8,
+      "targets": [
+        "terminal_outcome"
+      ],
+      "window": 6
+    },
+    "scope": "TripwireForecaster overrides apply to every primary and ablation run. The optional negative-prefix cap is shared with LinearPrefixBaseline; other comparator settings remain fixed implementation defaults.",
+    "seed_field": "Per-run initialization seed is recorded in runs[].seed, runs[].tripwire_config.seed, and runs[].linear_prefix_config.seed."
+  }
+}

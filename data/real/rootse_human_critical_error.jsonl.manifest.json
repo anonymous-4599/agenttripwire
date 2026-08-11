@@ -1,0 +1,441 @@
+{
+  "counts": {
+    "human_critical_error_labels": 102,
+    "steps": 5268,
+    "trajectories": 102
+  },
+  "files": [
+    {
+      "path": "data/auto-code-rover/gpt-4-0125/instance_astropy__astropy-14182.json",
+      "sha256": "29a4efc113b04e1147c83f1789566ee8e45bf2264a64f6d3762535729eced681"
+    },
+    {
+      "path": "data/auto-code-rover/gpt-4-0125/instance_django__django-10914.json",
+      "sha256": "49b824584e98768910e7ac1fc44de4e343428e8a73fe567a5b634c97e3c62feb"
+    },
+    {
+      "path": "data/auto-code-rover/gpt-4-0125/instance_django__django-13551.json",
+      "sha256": "468cb0ab5d2f8b274e09f249c6572c40d9a343551f41d104b184d5d364dc52a9"
+    },
+    {
+      "path": "data/auto-code-rover/gpt-4-0125/instance_django__django-14534.json",
+      "sha256": "f856ecabf254472e1f8b237f819277e7a9edbbf685eb56da3bef4fb395d4afba"
+    },
+    {
+      "path": "data/auto-code-rover/gpt-4-0125/instance_django__django-14787.json",
+      "sha256": "5841b1eaf63383766ba62b118dd194161f7ed3659292a71b03d2c98d8ded5c0b"
+    },
+    {
+      "path": "data/auto-code-rover/gpt-4-0125/instance_django__django-14999.json",
+      "sha256": "eb39d6cb5991b1b922ccded8debae9017861fe1684d5454e75875b22d293d35c"
+    },
+    {
+      "path": "data/auto-code-rover/gpt-4-0125/instance_django__django-15252.json",
+      "sha256": "5630b6a98fe70ee6a08a77805d4b45eb7bf9a24bc6a1db43b01fcce493fe5a95"
+    },
+    {
+      "path": "data/auto-code-rover/gpt-4-0125/instance_django__django-15695.json",
+      "sha256": "04f9170e92fe84967260ed2be4408845763f18d6b7ef5a92436b9f3859359c62"
+    },
+    {
+      "path": "data/auto-code-rover/gpt-4-0125/instance_sympy__sympy-12419.json",
+      "sha256": "2f170540fdf64b63025553fe421873c34fb6eb11f17b33c4805bf6e6f8b128a4"
+    },
+    {
+      "path": "data/auto-code-rover/gpt-4-0125/instance_sympy__sympy-22714.json",
+      "sha256": "b01b6cc81ced4d119451595e89c95e971e8ff6fc9b22c958dedc2b172b86524e"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/12rambau__sepal_ui-646.json",
+      "sha256": "fb223b626b3056a116dede956abeb73702f3ff6755da98d8838284558fe1124a"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/15five__scim2-filter-parser-13.json",
+      "sha256": "f0cb221e9af35745f651c25f04fe30a6a19af4bf196987ee7bcd846c4815b869"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/ansible__ansible-builder-336.json",
+      "sha256": "bc3c406bce5d496df30dbdd66f1eeab971cba26ad8f1ca0089b6ed5ceb156fb4"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/ARMmbed__mbed-tools-138.json",
+      "sha256": "c9666630a0a1903df78f035906cdddea01c577eb83236563eca97b2bc6f55577"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/ARMmbed__mbed-tools-91.json",
+      "sha256": "73479fb08e727280e246bdf03be08ca46ac4adc6ed1a4ba68a98c4c482d320b3"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/Azure__azure-cli-1876.json",
+      "sha256": "c8518962a536ff90e0dac01ccdbd1e46035c2059d6ac1d73230ac4688a3c2c73"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/AzureAD__microsoft-authentication-library-for-python-530.json",
+      "sha256": "3c16d3dfa8dc4884150e8eeaa033f0e42a8e58a320e83a9906d9eed763ece5e9"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/Bachmann1234__diff_cover-413.json",
+      "sha256": "ba70c428c8ebe02a2e5f087c9a707b751ee1849bc209c036c2abe7ef41debad3"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/BAMWelDX__weldx-384.json",
+      "sha256": "3cd969334984a22f1049148d73330ac371f31a103bde66b8e2ed35a3019b1fde"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/BoboTiG__ebook-reader-dict-2101.json",
+      "sha256": "a95b14c57ac4bd1b6b6f63878b3424a8cd87e06f81d86236ac76b64519879068"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/BoboTiG__ebook-reader-dict-2133.json",
+      "sha256": "8ef3cddba7bab95cd31f85a838020b5f0586069ca416f7726d7a0b0c9af9547c"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/BoboTiG__ebook-reader-dict-2145.json",
+      "sha256": "c320c5d17dd9cfe0b92852b60a3cf5c9464ad625400a7a49ed4bd7b228ad6a36"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/BoboTiG__ebook-reader-dict-2149.json",
+      "sha256": "3df5c8dc45aa082ce98fc9f02e60fc9a44f02fcbb7d7776c0cca1038b099d919"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/CODAIT__exchange-metadata-converter-25.json",
+      "sha256": "83da9d820388a8f666245395045dd5e575d0cdbfa15ce94a9544fe9f58e22399"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/CODAIT__exchange-metadata-converter-38.json",
+      "sha256": "61c579175b3e6440686f760ec0098321b05944c7cacdf2378a1ae6d333cb1ff3"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/CORE-GATECH-GROUP__serpent-tools-377.json",
+      "sha256": "cd0cad73e43ec7cd11b21de2583afe5d72ccd9105a6696d4c7639fe5b16cb367"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/CS-SI__eodag-634.json",
+      "sha256": "0abe38aaa4348bb26dfb999f8cdb04244ffa36c9ac8c6fe42ccf638f3e074634"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/David-Wobrock__sqlvalidator-43.json",
+      "sha256": "c4e6cd2e1255b70ceb8b007fcf10ea316f03a5b23fd58ae0023547dcdd181194"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/Delgan__loguru-1236.json",
+      "sha256": "efa63e759835636913c56d7025db6b561d5a63f9339c9874a9528ab26ab24709"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/Delgan__loguru-1299.json",
+      "sha256": "ceac58103f8f182ebf314731f6ecd68f25a32933182960ace3f31376c791b8b4"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/Dorthu__openapi3-57.json",
+      "sha256": "7e9a7867da45f279acd07cda498a362bd210aaf45faa81a3fbba0adab1647e05"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/Duke-GCB__lando-169.json",
+      "sha256": "29eb74df263c6da4dedaaf08ea85b73680f837912eca9549c4dd0d9bd7c37108"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/Duke-GCB__lando-173.json",
+      "sha256": "ea5b1f3743f9b04139eb001660509d752e85393266726cdda50907fc058368a5"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/Erotemic__ubelt-64.json",
+      "sha256": "d2846d26dc72798f26efe786e584f711718cf30e5faa6c3552b666645a2683f9"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/ESSS__conda-devenv-51.json",
+      "sha256": "c65c0b28d7290a937043afd4331932c3827ba489a4cb71e3f0d914b062f1bde2"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/ESSS__oop-ext-21.json",
+      "sha256": "3e1fa5e1952f337d866ec15fca007fa8d1984e1e4bf20a69b0bc5731164e18bd"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/Fatal1ty__mashumaro-116.json",
+      "sha256": "99e0b85c8e397d7b3a58d5edce17ecc81bdfc4d251e2a58a107c61934c7ebc6c"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/Fatal1ty__mashumaro-130.json",
+      "sha256": "ab6c8bc6b6776ead513892be0604cdc02749187b4d28d95476628d75354e1a2a"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/FirefighterBlu3__python-pam-32.json",
+      "sha256": "91eb919da91b793faf08864599889609848ce538f422ccbf372019c888561299"
+    },
+    {
+      "path": "data/openhands/qwen3-coder-480B-A35B-instruct/GjjvdBurg__paper2remarkable-43.json",
+      "sha256": "884671134436fcbb4abfd1dfd32737c2a9153dc19bca81080afcdc83fbb78802"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_ansible__ansible-6cc97447aac5816745278f3735af128afb255c81-v0f01c69f1e2528b935359cfe578530722bca2c59.json",
+      "sha256": "486e1a904536b9d46add4052a85e6defd0b83f9f3f050211d34db39993c6b31d"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_ansible__ansible-77658704217d5f166404fc67997203c25381cb6e-v390e508d27db7a51eece36bb6d9698b63a5b638a.json",
+      "sha256": "59d814d8edf49145a215f4f495848b3c7b8d37e4e0bfe4b088d435effd29e340"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_ansible__ansible-f86c58e2d235d8b96029d102c71ee2dfafd57997-v0f01c69f1e2528b935359cfe578530722bca2c59.json",
+      "sha256": "1bd23d15fb69045134891b76a918433c9924cec97ed856f35a43019ff755f048"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_future-architect__vuls-e4728e388120b311c4ed469e4f942e0347a2689b-v264a82e2f4818e30f5a25e4da53b27ba119f62b5.json",
+      "sha256": "7184276191987dbf9e44f627cc40b80c18af9b1648b70d7ff94c5cf0196166b9"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_future-architect__vuls-f6509a537660ea2bce0e57958db762edd3a36702.json",
+      "sha256": "89151fec20b4dfe1ad657029e0f02279aa529142e34cb56ef64bd27f61d42579"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_future-architect__vuls-fe8d252c51114e922e6836055ef86a15f79ad042.json",
+      "sha256": "7266f87aa0848ddd30a5ccfed231034ddbd69c3f898a220c86029d9564eb24a6"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_gravitational__teleport-007235446f85b1cbaef92664c3b3867517250f21.json",
+      "sha256": "0c795a764bfac1a880c7117e64fca0f0e1ee371b4ea829875d260c760d5bfde2"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_gravitational__teleport-46aa81b1ce96ebb4ebed2ae53fd78cd44a05da6c-vee9b09fb20c43af7e520f57e9239bbcf46b7113d.json",
+      "sha256": "9391ed9b17c79ee6f0c93000bdf94f50f0b311795c85222bc3db22a504cae6ca"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_gravitational__teleport-59d39dee5a8a66e5b8a18a9085a199d369b1fba8-v626ec2a48416b10a88641359a169d99e935ff037.json",
+      "sha256": "f62a8c5ed7f33c4aeb62177f87f09c19b3ef2fafc7de744e719c20e905fd28c0"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_gravitational__teleport-89f0432ad5dc70f1f6a30ec3a8363d548371a718.json",
+      "sha256": "50295c221abb40650ccb43763b571ec6d3b1d9808e91e353c6aa503b2166d8f4"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_internetarchive__openlibrary-2fe532a33635aab7a9bfea5d977f6a72b280a30c-v0f5aece3601a5b4419f7ccec1dbda2071be28ee4.json",
+      "sha256": "a08e9e60fc974ed35442cca9a2e8e8b918002d1539c187a432272795e5e27946"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_internetarchive__openlibrary-3f7db6bbbcc7c418b3db72d157c6aed1d45b2ccf-v430f20c722405e462d9ef44dee7d34c41e76fe7a.json",
+      "sha256": "c804f60dfa89b0473b83891546b45a0dff5f0b2e091b2251d91a467214d68129"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_internetarchive__openlibrary-4b7ea2977be2747496ba792a678940baa985f7ea-v0f5aece3601a5b4419f7ccec1dbda2071be28ee4.json",
+      "sha256": "b1238989df62de8b3cc23a89a8b625bb9fa4a84f37cdb543c8eef933372084d2"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_internetarchive__openlibrary-798055d1a19b8fa0983153b709f460be97e33064-v13642507b4fc1f8d234172bf8129942da2c2ca26.json",
+      "sha256": "d13bd6f4eb8111a59cca7692e6359c46ae3f790ec758b293437bc46c12fd6e16"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_internetarchive__openlibrary-e1e502986a3b003899a8347ac8a7ff7b08cbfc39-v08d8e8889ec945ab821fb156c04c7d2e2810debb.json",
+      "sha256": "16f19b3d5da0ca3699c7816221d3252e03156aaf4df5f211950dafa175081076"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_navidrome__navidrome-0130c6dc13438b48cf0fdfab08a89e357b5517c9.json",
+      "sha256": "70ec01f19cf2f40b073fb7c32bf2ca9663ce46a7bd3b1c9c08636d637bd39c39"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_navidrome__navidrome-0488fb92cb02a82924fb1181bf1642f2e87096db.json",
+      "sha256": "f867b4207d2dc48e669adc2e7fba9c32398eecf76b619baac59b00dc1ab8be29"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_navidrome__navidrome-23bebe4e06124becf1000e88472ae71a6ca7de4c.json",
+      "sha256": "7cc258788716b1cb8ec3b6593b031a5b0e39aa057c6126317a00bd03bb4421e3"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_navidrome__navidrome-56303cde23a4122d2447cbb266f942601a78d7e4.json",
+      "sha256": "9b39daa188b998d1690297690f0d65f18ae78fdb266fae14cfbfe7055b40749d"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_navidrome__navidrome-89b12b34bea5687c70e4de2109fd1e7330bb2ba2.json",
+      "sha256": "6462315d043045f6c6586f92f67f2a2578b4c967585896122904295bb0c53ca4"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_navidrome__navidrome-9c3b4561652a15846993d477003e111f0df0c585.json",
+      "sha256": "ee5a26e244fc745e6764ff6c52cb76ace56de2245b65058c8ee33772be24d7c1"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_navidrome__navidrome-dfa453cc4ab772928686838dc73d0130740f054e.json",
+      "sha256": "e8c73c331f9d63b93281f3552ea5f12367dfa7b88d9dea6435cec4790accf017"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_navidrome__navidrome-e12a14a87d392ac70ee4cc8079e3c3e0103dbcb2.json",
+      "sha256": "41bad709e731fd97eabe36381f4570cf55d328b49afa9684003390bf2889e0a7"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_NodeBB__NodeBB-70b4a0e2aebebe8f2f559de6680093d96a697b2f-vnan.json",
+      "sha256": "6572bc3425d8a0ecf92711ca642f8143ce2404aea0976308a9e8234ac1f04628"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_NodeBB__NodeBB-84dfda59e6a0e8a77240f939a7cb8757e6eaf945-v2c59007b1005cd5cd14cbb523ca5229db1fd2dd8.json",
+      "sha256": "600393b66228bd98c89a8979976b37a244caa58f30ddc0ebfef50b351bd6c67a"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_NodeBB__NodeBB-f1a80d48cc45877fcbadf34c2345dd9709722c7f-v4fbcfae8b15e4ce5d132c408bca69ebb9cf146ed.json",
+      "sha256": "4e5abf7066ed5f57844ccede5541f4d4be60ec15eaa3a46c85896451fa9538b9"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_NodeBB__NodeBB-f48ed3658aab7be0f1165d4c1f89af48d7865189-v0495b863a912fbff5749c67e860612b91825407c.json",
+      "sha256": "8d0f10040c294511003d38863a53f44509b1b0c0abc526462b8708474d959c58"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_qutebrowser__qutebrowser-305e7c96d5e2fdb3b248b27dfb21042fb2b7e0b8-v2ef375ac784985212b1805e1d0431dc8f1b3c171.json",
+      "sha256": "09e778b50e85dd3831145d2badccca97968f362437c70378dc59bd7378bb11a4"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_qutebrowser__qutebrowser-6dd402c0d0f7665d32a74c43c5b4cf5dc8aff28d-v5fc38aaf22415ab0b70567368332beee7955b367.json",
+      "sha256": "f81c6c864212a5110b63d4db78a74ba0f47173711baa1d14ee6079b06d9399e5"
+    },
+    {
+      "path": "data/swe-agent/claude45/instance_qutebrowser__qutebrowser-e15d26630934d0b6415ed2295ac42fd570a57620-va0fd88aac89cde702ec1ba84877234da33adce8a.json",
+      "sha256": "5c870bad9efb80ecd5a8d0d4797dafca68981a5e65fa1690c86344b9fb4c2422"
+    },
+    {
+      "path": "data/swe-agent/gemini2/instance_ansible__ansible-5e369604e1930b1a2e071fecd7ec5276ebd12cb1-v0f01c69f1e2528b935359cfe578530722bca2c59.json",
+      "sha256": "75719d0982c9b1732500a1a0c3e0bc5a6c3f03277051ed77ae3187f1467a5747"
+    },
+    {
+      "path": "data/swe-agent/gemini2/instance_future-architect__vuls-407407d306e9431d6aa0ab566baa6e44e5ba2904.json",
+      "sha256": "acd4694cd9c1879e63f145398578dfc2f624376453e7a0848a91656eaccfe90b"
+    },
+    {
+      "path": "data/swe-agent/gemini2/instance_future-architect__vuls-4b680b996061044e93ef5977a081661665d3360a.json",
+      "sha256": "261e18b87e4191bed34629409b2171069ca4d5258019664c78dee5e763c23727"
+    },
+    {
+      "path": "data/swe-agent/gemini2/instance_future-architect__vuls-be7b9114cc9545e68fb0ee7bc63d7ec53d1a00ad.json",
+      "sha256": "b5a481bbd8499a14cde1e312281412afa7b2cdf825035383021715655cbcefe1"
+    },
+    {
+      "path": "data/swe-agent/gemini2/instance_internetarchive__openlibrary-1894cb48d6e7fb498295a5d3ed0596f6f603b784-v0f5aece3601a5b4419f7ccec1dbda2071be28ee4.json",
+      "sha256": "834708f455bf6f8f3603ff3357309ef757a61ce96cba1f6786b566f759fd53be"
+    },
+    {
+      "path": "data/swe-agent/gemini2/instance_internetarchive__openlibrary-5069b09e5f64428dce59b33455c8bb17fe577070-v8717e18970bcdc4e0d2cea3b1527752b21e74866.json",
+      "sha256": "cd4b4772af6ee2ee2d61087ccfd331f0ee732d5e84342587ab44fe99ee711ede"
+    },
+    {
+      "path": "data/swe-agent/gemini2/instance_navidrome__navidrome-09ae41a2da66264c60ef307882362d2e2d8d8b89.json",
+      "sha256": "4cbb2317346d8490edd7a370fb159063c8445edc2a29a1f7558b73c3fe45cfc5"
+    },
+    {
+      "path": "data/swe-agent/gemini2/instance_navidrome__navidrome-97434c1789a6444b30aae5ff5aa124a96a88f504.json",
+      "sha256": "151b80cca5b8d6c3529eb9657edcb0f7e6b0cbe06192bf638239d0c7ad210c6a"
+    },
+    {
+      "path": "data/swe-agent/gemini2/instance_navidrome__navidrome-9c3b4561652a15846993d477003e111f0df0c585.json",
+      "sha256": "cd3bea095b29a76d4101719fe61dbf8c32e45e3da0fd621f4ebbf5eb3ff470b0"
+    },
+    {
+      "path": "data/swe-agent/gemini2/instance_NodeBB__NodeBB-82562bec444940608052f3e4149e0c61ec80bf3f-vd59a5728dfc977f44533186ace531248c2917516.json",
+      "sha256": "5d6c4fa12a6b2984f2f689aee65aca54c8085a2a507dee84671caa7eb402c0ac"
+    },
+    {
+      "path": "data/swe-agent/gemini2/instance_qutebrowser__qutebrowser-0b621cb0ce2b54d3f93d8d41d8ff4257888a87e5-v2ef375ac784985212b1805e1d0431dc8f1b3c171.json",
+      "sha256": "a721f930d4ad0dd8c2847a6b08f256dc0f7def3bd3a32a4eddcf1d1c8c49cadf"
+    },
+    {
+      "path": "data/swe-agent/gemini2/instance_qutebrowser__qutebrowser-6dd402c0d0f7665d32a74c43c5b4cf5dc8aff28d-v5fc38aaf22415ab0b70567368332beee7955b367.json",
+      "sha256": "f9aef1520e6bb1ba9f51ffe5d3b039e7ff4cde3b3d6d6e50f642c6e36cb3e9d3"
+    },
+    {
+      "path": "data/swe-agent/gpt5/instance_ansible__ansible-83fb24b923064d3576d473747ebbe62e4535c9e3-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5.json",
+      "sha256": "40d625cfd56974b728a346d7e90a43848cc939551eb73247799a160b0d8b0b69"
+    },
+    {
+      "path": "data/swe-agent/gpt5/instance_ansible__ansible-b5e0293645570f3f404ad1dbbe5f006956ada0df-v0f01c69f1e2528b935359cfe578530722bca2c59.json",
+      "sha256": "51f6a9e140e59f2b65a32843c86d94bfcdf938ac2073596a62be5091efd8fa8a"
+    },
+    {
+      "path": "data/swe-agent/gpt5/instance_ansible__ansible-b748edea457a4576847a10275678127895d2f02f-v1055803c3a812189a1133297f7f5468579283f86.json",
+      "sha256": "afc780c028b11200968decc17d46d151966918fc7b7af31a6a46cbb48403f97c"
+    },
+    {
+      "path": "data/swe-agent/gpt5/instance_future-architect__vuls-7e91f5ef7e5712b1a3d7d5066ad6607e9debc21c.json",
+      "sha256": "ee11f7e358275f034d55904d65accc83b61086cc6804424020e4400e7832ed31"
+    },
+    {
+      "path": "data/swe-agent/gpt5/instance_internetarchive__openlibrary-0a90f9f0256e4f933523e9842799e39f95ae29ce-v76304ecdb3a5954fcf13feb710e8c40fcf24b73c.json",
+      "sha256": "9970491f2bb17efb2486e31ff64271ebad09009d6676795a8113783d253f5dcb"
+    },
+    {
+      "path": "data/swe-agent/gpt5/instance_internetarchive__openlibrary-431442c92887a3aece3f8aa771dd029738a80eb1-v76304ecdb3a5954fcf13feb710e8c40fcf24b73c.json",
+      "sha256": "1b55adb8ef829d08f949773b7dcceada4fb7ec91f92f44812b94d543c2b8526a"
+    },
+    {
+      "path": "data/swe-agent/gpt5/instance_internetarchive__openlibrary-e1e502986a3b003899a8347ac8a7ff7b08cbfc39-v08d8e8889ec945ab821fb156c04c7d2e2810debb.json",
+      "sha256": "f480cb2815c3c55c068014b2837e422896a8f568779cba48604efcc283f84da8"
+    },
+    {
+      "path": "data/swe-agent/gpt5/instance_internetarchive__openlibrary-e8084193a895d8ee81200f49093389a3887479ce-ve8c8d62a2b60610a3c4631f5f23ed866bada9818.json",
+      "sha256": "41929d44acd3d715a2c9e4d04212671f7622d2ebb6aa4360578fa5741c7d9416"
+    },
+    {
+      "path": "data/swe-agent/gpt5/instance_navidrome__navidrome-6c6223f2f9db2c8c253e0d40a192e3519c9037d1.json",
+      "sha256": "ce0b0481c40fac5359de0f1999104f98f69995cc68c40104106d3f2b3ea8eada"
+    },
+    {
+      "path": "data/swe-agent/gpt5/instance_navidrome__navidrome-89b12b34bea5687c70e4de2109fd1e7330bb2ba2.json",
+      "sha256": "390d972ca0bb973af9511cf60603cea427a11cebc9ed3601b628956169107572"
+    },
+    {
+      "path": "data/swe-agent/gpt5/instance_qutebrowser__qutebrowser-77c3557995704a683cdb67e2a3055f7547fa22c3-v363c8a7e5ccdf6968fc7ab84a2053ac78036691d.json",
+      "sha256": "055d51499a5b270f976ddae977af844a45175565114d24d3334600821af39f49"
+    },
+    {
+      "path": "data/swe-agent-live/claude-sonnet-4-5/instance_django__django-15022.json",
+      "sha256": "32f782ef5c3cb397f7a78c100fcdc83a38f6ec1bf378650fab470a9d8d17e979"
+    },
+    {
+      "path": "data/swe-agent-live/claude-sonnet-4-5/instance_django__django-15128.json",
+      "sha256": "f558f7110cfb7ee21faa4217df48b46814be1fb36fb91a2b646b258446147c00"
+    },
+    {
+      "path": "data/swe-agent-live/claude-sonnet-4-5/instance_matplotlib__matplotlib-25775.json",
+      "sha256": "12ac88ad572044e18108a336837aa589456c1031a851b638d79bf692635b495a"
+    },
+    {
+      "path": "data/swe-agent-live/claude-sonnet-4-5/instance_sympy__sympy-13031.json",
+      "sha256": "ea94e06e400b0e387e213e657fffafef4695f54d4365f3801b234b4f76a4610f"
+    },
+    {
+      "path": "data/swe-agent-live/claude-sonnet-4-5/instance_sympy__sympy-13878.json",
+      "sha256": "59366adcae2c422eef88a1738444817fd277134e3e839c1ab5fb02439afe7818"
+    },
+    {
+      "path": "data/swe-agent-live/gpt5/instance_matplotlib__matplotlib-20826.json",
+      "sha256": "15c01954c8250c851340cc693f9d1f13a46d8309d05f04b23c04a01c657dc842"
+    },
+    {
+      "path": "data/swe-agent-live/gpt5/instance_pytest-dev__pytest-5787.json",
+      "sha256": "81208ad5b9db9278aa9f819c9b3350fe8783ba9bc58a0351fb17916762d3d448"
+    },
+    {
+      "path": "data/swe-agent-live/gpt5mini/instance_django__django-15280.json",
+      "sha256": "fd00803850f17dca3d122852a1408d24772dbfdd6558472310918e8b657ce0d3"
+    },
+    {
+      "path": "data/swe-agent-live/gpt5mini/instance_sphinx-doc__sphinx-10435.json",
+      "sha256": "103dbc2799376d98685cb36b7a140c122c0e54aa26a3b6603e80288fce4f5f90"
+    }
+  ],
+  "label_protocol": {
+    "failure_step": "RootSE human-annotated earliest decisive error, source zero-based index",
+    "irrecoverable_step": null,
+    "label_kind": "human_critical_error",
+    "prohibited_features": [
+      "gold_patch",
+      "test_patch",
+      "failed_tests",
+      "failure_reason",
+      "original_mission_prompt",
+      "original_traj.thought",
+      "original_traj.execution_time",
+      "original_traj.extra_info"
+    ]
+  },
+  "limit": null,
+  "output": "data\\real\\rootse_human_critical_error.jsonl",
+  "schema_version": "agentripwire-rootse-human-critical-error-v1",
+  "source_dataset": "dengdan1999/RootSE",
+  "source_license": "MIT",
+  "source_revision": "c3e54cf25f99eddd85d8c9cbe3f41528e5e7f957",
+  "source_url": "https://huggingface.co/datasets/dengdan1999/RootSE",
+  "split_groups": 35,
+  "warning": "All RootSE trajectories are failed cases. This export supports human-critical-error onset analysis, not standalone false-alert or irrecoverability claims."
+}

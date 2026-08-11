@@ -1,0 +1,170 @@
+{
+  "dataset": "TerminalBench terminal non-success proxy",
+  "runs": [
+    {
+      "candidate": {
+        "epochs": 8,
+        "hidden_dim": 12,
+        "l2": 0.001,
+        "learning_rate": 0.05,
+        "max_negative_prefixes_per_trajectory": 8,
+        "name": "compact_12x8_cap8",
+        "window": 6
+      },
+      "elapsed_seconds": 167.4410861,
+      "macro_average_precision": 0.04284780776653837,
+      "metrics": {
+        "horizon_1": {
+          "average_precision": 0.015458142532702883,
+          "brier": 0.014216436846578877,
+          "ece": 0.0019235219674390205,
+          "n": 18082.0,
+          "positive_rate": 0.014378940382701029,
+          "roc_auc": 0.5369021002563815
+        },
+        "horizon_3": {
+          "average_precision": 0.044523204252742275,
+          "brier": 0.04224729796490478,
+          "ece": 0.03214774607797419,
+          "n": 18082.0,
+          "positive_rate": 0.041864837960402614,
+          "roc_auc": 0.5478449717023033
+        },
+        "horizon_5": {
+          "average_precision": 0.06856207651416994,
+          "brier": 0.08913307949637563,
+          "ece": 0.09331750867867328,
+          "n": 18082.0,
+          "positive_rate": 0.06686207277955979,
+          "roc_auc": 0.533723912357079
+        }
+      },
+      "seed": 13
+    },
+    {
+      "candidate": {
+        "epochs": 12,
+        "hidden_dim": 16,
+        "l2": 0.001,
+        "learning_rate": 0.03,
+        "max_negative_prefixes_per_trajectory": 12,
+        "name": "compact_16x12_cap12",
+        "window": 6
+      },
+      "elapsed_seconds": 250.60355090000002,
+      "macro_average_precision": 0.04154671411152503,
+      "metrics": {
+        "horizon_1": {
+          "average_precision": 0.016588335850826422,
+          "brier": 0.014213542196968099,
+          "ece": 0.00032135300378837925,
+          "n": 18082.0,
+          "positive_rate": 0.014378940382701029,
+          "roc_auc": 0.5466635877869185
+        },
+        "horizon_3": {
+          "average_precision": 0.04141006679732579,
+          "brier": 0.052194889227057305,
+          "ece": 0.05299088700775049,
+          "n": 18082.0,
+          "positive_rate": 0.041864837960402614,
+          "roc_auc": 0.5176431993076643
+        },
+        "horizon_5": {
+          "average_precision": 0.06664173968642288,
+          "brier": 0.09607410438488265,
+          "ece": 0.09444601878446619,
+          "n": 18082.0,
+          "positive_rate": 0.06686207277955979,
+          "roc_auc": 0.5242236104617882
+        }
+      },
+      "seed": 13
+    },
+    {
+      "candidate": {
+        "epochs": 15,
+        "hidden_dim": 24,
+        "l2": 0.001,
+        "learning_rate": 0.03,
+        "max_negative_prefixes_per_trajectory": 12,
+        "name": "wide_24x15_cap12",
+        "window": 6
+      },
+      "elapsed_seconds": 350.8702448,
+      "macro_average_precision": 0.048651319468121346,
+      "metrics": {
+        "horizon_1": {
+          "average_precision": 0.019948818897496966,
+          "brier": 0.014172321178430182,
+          "ece": 0.0008184391735314353,
+          "n": 18082.0,
+          "positive_rate": 0.014378940382701029,
+          "roc_auc": 0.5480462781523269
+        },
+        "horizon_3": {
+          "average_precision": 0.05011347693631595,
+          "brier": 0.04024150145733124,
+          "ece": 0.008325431714086675,
+          "n": 18082.0,
+          "positive_rate": 0.041864837960402614,
+          "roc_auc": 0.5563651232079238
+        },
+        "horizon_5": {
+          "average_precision": 0.0758916625705511,
+          "brier": 0.06358352466867741,
+          "ece": 0.023969031508954988,
+          "n": 18082.0,
+          "positive_rate": 0.06686207277955979,
+          "roc_auc": 0.5606941400450022
+        }
+      },
+      "seed": 13
+    },
+    {
+      "candidate": {
+        "epochs": 12,
+        "hidden_dim": 16,
+        "l2": 0.001,
+        "learning_rate": 0.03,
+        "max_negative_prefixes_per_trajectory": 12,
+        "name": "window8_16x12_cap12",
+        "window": 8
+      },
+      "elapsed_seconds": 255.23792799999978,
+      "macro_average_precision": 0.04176773034087955,
+      "metrics": {
+        "horizon_1": {
+          "average_precision": 0.015652687887884105,
+          "brier": 0.014215153580778113,
+          "ece": 0.00031202088488008206,
+          "n": 18082.0,
+          "positive_rate": 0.014378940382701029,
+          "roc_auc": 0.5250662534637397
+        },
+        "horizon_3": {
+          "average_precision": 0.04191386603648572,
+          "brier": 0.04674425243289729,
+          "ece": 0.03928751513473369,
+          "n": 18082.0,
+          "positive_rate": 0.041864837960402614,
+          "roc_auc": 0.521337511747023
+        },
+        "horizon_5": {
+          "average_precision": 0.06773663709826881,
+          "brier": 0.0925603818774123,
+          "ece": 0.08868549708161425,
+          "n": 18082.0,
+          "positive_rate": 0.06686207277955979,
+          "roc_auc": 0.5302941887129643
+        }
+      },
+      "seed": 13
+    }
+  ],
+  "scope": "validation-only model selection; test partition not loaded",
+  "selection_metric": "macro average precision across H={1,3,5}",
+  "target": "terminal_outcome",
+  "train": "data/real/terminalbench/train.jsonl",
+  "valid": "data/real/terminalbench/valid.jsonl"
+}
